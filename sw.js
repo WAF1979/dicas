@@ -3,7 +3,7 @@
  * Suporte completo a Progressive Web App (PWA), atualizações automáticas e funcionamento offline
  */
 
-const CACHE_NAME = 'tutorial-app-v1792784246';
+const CACHE_NAME = 'tutorial-app-v4-restored-original';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -11,6 +11,8 @@ const STATIC_ASSETS = [
   './styles.css',
   './app.js',
   './manifest.json',
+  './assets/brand_logo_header.png',
+  './assets/hero_illustration.png',
   './unifort_hotsales_banner.png',
   './assets/brand_unifort_icon.png',
   './assets/brand_unifort_text_logo.png',

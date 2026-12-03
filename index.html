@@ -4,578 +4,531 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Universidade Unifort</title>
+  
+  <!-- Configurações PWA e Favicons -->
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" type="image/x-icon" href="./favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/icons/icon-32x32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png">
   <link rel="icon" type="image/png" sizes="192x192" href="./assets/icons/icon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png">
-  <meta name="theme-color" content="#03173d">
+  <meta name="theme-color" content="#16375c">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="UniFort">
+
   <script>
-    // Captura o evento de instalação antes de qualquer outro carregamento da página
+    // Captura evento de instalação PWA antes de outros scripts
     window._pwaDeferredPrompt = null;
     window.addEventListener('beforeinstallprompt', function(e) {
       e.preventDefault();
       window._pwaDeferredPrompt = e;
     });
   </script>
-  <link rel="stylesheet" href="styles.css?v=1792784246">
-  <!-- Fonte Inter para tipografia moderna e legível -->
+
+  <!-- Folha de Estilos Corporativa -->
+  <link rel="stylesheet" href="styles.css?v=2.0">
+  
+  <!-- Fonte Inter para tipografia de alto padrão -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <!-- BACKGROUND DE TELA INTEIRA (OCUPANDO 100% DA TELA) -->
-  <div class="site-fullscreen-bg" style="background-image: url('https://i.ibb.co/nMR9P7xc/Gemini-Generated-Image-v0lmvqv0lmvqv0lm.jpg');"></div>
-  <div class="site-fullscreen-overlay"></div>
+  <!-- ==========================================================================
+       CABEÇALHO PRINCIPAL INSTITUCIONAL (FIEL AO ANEXO)
+       ========================================================================== -->
+  <header class="site-header">
+    <div class="container header-container">
+      
+      <!-- Marca / Logotipo UniFort Universidade -->
+      <a href="#" class="brand-area" title="Universidade UniFort - Página Inicial">
+        <img src="assets/brand_logo_header.png?v=original" alt="UniFort Universidade" class="brand-logo-img">
+      </a>
 
-  <!-- EFEITOS DE VENTO, BOLINHAS E PARTÍCULAS EM TODA A TELA (DESATIVADOS / COMENTADOS PARA MÁXIMO DESEMPENHO NO CELULAR)
-  <div class="wind-particles-wrapper">
-    <div class="wind-lines-zone">
-      <div class="wind-line line-1"></div>
-      <div class="wind-line line-2"></div>
-      <div class="wind-line line-3"></div>
-      <div class="wind-line line-4"></div>
+      <!-- Menu de Navegação Horizontal Central -->
+      <nav class="header-nav" aria-label="Navegação Principal">
+        <li class="nav-item">
+          <a href="#" class="nav-link active" id="navHomeBtn">Home</a>
+        </li>
+        <li class="nav-item">
+          <a href="#dicas" class="nav-link" id="navDicasBtn" title="Dicas e Diagnósticos do HotSales">Dicas e Usabilidade do HS</a>
+        </li>
+        <li class="nav-item">
+          <a href="#treinamentos" class="nav-link" id="navTreinamentosBtn" title="Treinamento EAD e Capacitação">Treinamento EAD</a>
+        </li>
+      </nav>
+
+      <!-- Ações à Direita: Busca & Usuário / Acesso Web -->
+      <div class="header-actions">
+        <!-- Botão Busca (Lupa com fundo Azul Marinho - Busca Geral Coringa) -->
+        <button type="button" class="action-btn-navy" id="headerSearchBtn" title="Busca Geral Coringa - Pesquisar em todo o portal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <!-- Botão Navegação / Acesso Rápido (Ícone de Bússola com fundo Verde) -->
+        <button type="button" class="action-btn-green" id="headerProfileBtn" title="Navegação e Portais HotSales">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+          </svg>
+        </button>
+
+        <!-- Botão Hamburger para Dispositivos Móveis -->
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Abrir Menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
     </div>
 
-    <div class="particle p1">.</div>
-    <div class="particle p2">.</div>
-    <div class="particle p3">.</div>
-    <div class="particle p4">.</div>
-    <div class="particle p5">.</div>
-    <div class="particle p6">.</div>
-    <div class="particle p7">.</div>
-    <div class="particle p8">.</div>
-    <div class="particle p9">.</div>
-    <div class="particle p10">.</div>
-    <div class="particle p11">.</div>
-    <div class="particle p12">.</div>
-
-    <div class="glowing-orb orb-1"></div>
-    <div class="glowing-orb orb-2"></div>
-    <div class="glowing-orb orb-3"></div>
-  </div>
-  -->
-
-  <!-- CABEÇALHO PRINCIPAL INSTITUCIONAL COM ACESSO WEB E DOWNLOADS -->
-  <header class="app-header">
-    <div class="container header-content">
-      <div class="brand-header-area">
-        <div class="brand-header-icon" title="Universidade Unifort">
-          <!-- <img src="./assets/brand_unifort_icon.png?v=1792778824" alt="Universidade Unifort" class="brand-header-img"> -->
-        </div>
-        <div class="brand-header-text">
-          <div class="fontes" title="Universidade Unifort">
-            <div class="unifort">
-              <h1 class="uni texto-contorno">UNI</h1>
-              <div class="subunifort">
-                <h6 class="versidade texto-contorno">versidade</h6>
-                <!-- A imagem utiliza 'fort' em letras minúsculas -->
-                <h6 class="fort texto-contorno">fort</h6> 
-              </div>
-            </div>
-          </div>
-          <p class="subtitle">Aprenda a utilizar. Descubra soluções. Simplifique suas tarefas.</p>
-        </div>
-      </div>
-
-      <!-- BOTÕES DE ACESSO DIRETO PELA WEB E DOWNLOAD DO APP NO TOPO -->
-      <div class="header-right-actions">
-        <!-- BOTÃO DE ACESSO DIRETO PELA WEB COM ÍCONE DE GLOBO -->
-        <a href="https://webunifort.hotsales.com.br/#/login" target="_blank" rel="noopener" class="app-btn btn-web-access" title="Acessar Sistema Web">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="10"></circle>
-            <line x1="2" y1="12" x2="22" y2="12"></line>
-            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10z"></path>
-          </svg>
-          <div class="app-btn-text">
-            <span class="btn-sub">ACESSO DIRETO</span>
-            <span class="btn-title">HotSales versão web ↗</span>
-          </div>
-        </a>
-
-        <!-- BOTÕES DE DOWNLOAD DAS LOJAS GOOGLE PLAY & APP STORE -->
-        <div class="app-download-buttons">
-          <a href="https://play.google.com/store/apps/details?id=br.com.dynamicssales.dynamicssales&pcampaignid=web_share" target="_blank" rel="noopener" class="app-btn btn-google-play" title="Baixar na Google Play Store">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L18.81,13.12C19.43,12.5 19.43,11.5 18.81,10.87L16.81,8.87L14.75,10.93L14.75,13.06L16.81,15.12M4.5,3.19L13.1,11.79L15.34,9.55L5.77,2.5C5.35,2.19 4.82,2.44 4.5,3.19M4.5,20.81C4.82,21.56 5.35,21.81 5.77,21.5L15.34,14.45L13.1,12.21L4.5,20.81Z"/>
-            </svg>
-            <div class="app-btn-text">
-              <span class="btn-sub">Baixe ou Atualize o HS</span>
-              <span class="btn-title">Play Store</span>
-            </div>
-          </a>
-
-          <a href="https://apps.apple.com/br/app/hotsales/id1413947343" target="_blank" rel="noopener" class="app-btn btn-app-store" title="Baixar na Apple App Store">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.09,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,7.87 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.04 15.94,2C16.07,3.17 15.6,4.35 14.9,5.19C14.21,6.04 13.07,6.7 11.95,6.61C11.8,5.46 12.36,4.26 13,3.5Z"/>
-            </svg>
-            <div class="app-btn-text">
-              <span class="btn-sub">Baixe ou Atualize o HS</span>
-              <span class="btn-title">App Store</span>
-            </div>
-          </a>
-        </div>
-      </div>
+    <!-- Gaveta de Navegação Mobile (Exibida em telas menores) -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+      <ul class="mobile-nav-list">
+        <li><a href="#" class="mobile-nav-link active" data-action="home">Home</a></li>
+        <li><a href="#dicas" class="mobile-nav-link" data-action="dicas">Dicas e Usabilidade</a></li>
+        <li><a href="#treinamentos" class="mobile-nav-link" data-action="treinamentos">Treinamento EAD</a></li>
+      </ul>
     </div>
   </header>
 
-  <!-- SEÇÃO PRINCIPAL UNIFICADA E RESPONSIVA (GRID AUTO-ORGANIZÁVEL PARA NOTEBOOK, TABLET E CELULAR) -->
-  <main class="main-content container main-dashboard">
-    <div class="dashboard-grid">
-      <!-- COLUNA DA ESQUERDA: RECOMENDAÇÃO INICIAL / CHECKLIST -->
-      <div class="dashboard-col dashboard-col-left">
-        <div class="hero-glass-box-subtle">
-          <!-- CABEÇALHO DA RECOMENDAÇÃO -->
-          <div class="hero-clean-header">
-            <div class="hero-clean-badge">
-              RECOMENDAÇÃO INICIAL
-            </div>
-            <h2>Como verificar e atualizar o aplicativo <span style="font-weight: 100;font-size: 20px;">HotSales</span></h2>
+  <!-- ==========================================================================
+       SEÇÃO HERO PRINCIPAL (TEXTOS E ILUSTRAÇÃO CORPORATIVA)
+       ========================================================================== -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      
+      <!-- Coluna da Esquerda: Textos de Impacto -->
+      <div class="hero-text-col">
+        <h1 class="hero-headline">
+          <span class="title-navy">Navegue</span><span class="title-green">e evolua</span>
+        </h1>
+
+        <p class="hero-description">
+          Tire suas dúvidas, encontre dicas e soluções para o HotSales e aproveite nossos conteúdos e vídeos de treinamento.
+        </p>
+
+        <div class="hero-callout">
+          <span class="callout-navy">MAIS APRENDIZADO, MAIS RESULTADOS!</span>
+          <span class="callout-green">APRENDA, DESCUBRA E SIMPLIFIQUE SEU DIA A DIA.</span>
+        </div>
+              
+        <!-- Card de Recomendação Inicial no Hero com Links em Linha (Posicionado Mais Acima) -->
+        <div class="hero-recommendation-card">
+          <div class="rec-badge-title-row">
+            <span class="rec-badge">RECOMENDAÇÃO INICIAL</span>
+            <span class="rec-card-title">Como verificar e atualizar o aplicativo HotSales:</span>
           </div>
 
-          <!-- LISTA POR LINHA SEPARADA POR LINHAS DIVISÓRIAS -->
-          <div class="checklist-lines-list">
-            <div class="chk-line-item">
-              <div class="chk-line-number">1</div>
-              <div class="chk-line-text">
-                <strong>Verifique na loja:</strong> Acesse a <a href="https://play.google.com/store/apps/details?id=br.com.dynamicssales.dynamicssales&pcampaignid=web_share" target="_blank" rel="noopener" class="hero-store-link">Play Store ↗</a> ou <a href="https://apps.apple.com/br/app/hotsales/id1413947343" target="_blank" rel="noopener" class="hero-store-link">App Store ↗</a> e confira se há uma versão mais recente.
-              </div>
+          <div class="rec-steps-row">
+            <div class="rec-step-item">
+              <span class="rec-step-num">1</span>
+              <span class="rec-step-text"><strong>Verifique na loja:</strong> Confira se há versão recente na Play Store ou App Store.</span>
             </div>
-            <div class="chk-line-item">
-              <div class="chk-line-number">2</div>
-              <div class="chk-line-text">
-                <strong>Atualize:</strong> Se aparecer a opção &ldquo;Atualizar&rdquo;, toque nela para instalar a versão mais recente.
-              </div>
+            <div class="rec-step-item">
+              <span class="rec-step-num">2</span>
+              <span class="rec-step-text"><strong>Atualize:</strong> Toque em "Atualizar" para instalar a versão mais recente.</span>
             </div>
+          </div>
+
+          <!-- Links de Aplicativos em Linha -->
+          <div class="hero-inline-links-bar">
+            <a href="https://play.google.com/store/apps/details?id=br.com.dynamicssales.dynamicssales&pcampaignid=web_share" target="_blank" rel="noopener" class="inline-app-btn btn-inline-play" title="Baixar na Google Play Store">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#509c3e">
+                <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.6 3,21.09 3,20.5M16.81,15.12L18.81,13.12C19.43,12.5 19.43,11.5 18.81,10.87L16.81,8.87L14.75,10.93L14.75,13.06L16.81,15.12M4.5,3.19L13.1,11.79L15.34,9.55L5.77,2.5C5.35,2.19 4.82,2.44 4.5,3.19M4.5,20.81C4.82,21.56 5.35,21.81 5.77,21.5L15.34,14.45L13.1,12.21L4.5,20.81Z"/>
+              </svg>
+              <span>Google Play</span>
+            </a>
+
+            <a href="https://apps.apple.com/br/app/hotsales/id1413947343" target="_blank" rel="noopener" class="inline-app-btn btn-inline-apple" title="Baixar na Apple App Store">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#16375c">
+                <path d="M18.71,19.5C17.88,20.74 17,21.95 15.66,21.97C14.32,22 13.89,21.18 12.37,21.18C10.84,21.18 10.37,21.95 9.09,22C7.79,22.05 6.8,20.68 5.96,19.47C4.25,7.87 2.94,12.45 4.7,9.39C5.57,7.87 7.13,6.91 8.82,6.88C16.57,6.87 18.39,7.1 19.56,8.82C19.47,8.88 17.39,10.1 17.41,12.63C17.44,15.65 20.06,16.66 20.09,16.67C20.06,16.74 19.67,18.11 18.71,19.5M13,3.5C13.73,2.67 14.94,2.04 15.94,2C16.07,3.17 15.6,4.35 14.9,5.19C14.21,6.04 13.07,6.7 11.95,6.61C11.8,5.46 12.36,4.26 13,3.5Z"/>
+              </svg>
+              <span>App Store</span>
+            </a>
+
+            <a href="https://webunifort.hotsales.com.br/#/login" target="_blank" rel="noopener" class="inline-app-btn btn-inline-web" title="Acessar Sistema HotSales Web">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10z"></path>
+              </svg>
+              <span>HotSales Web ↗</span>
+            </a>
           </div>
         </div>
       </div>
 
-      <!-- COLUNA DA DIREITA: TREINAMENTOS, CATÁLOGO, PORTAIS E INSTALAR APP -->
-      <div class="dashboard-col dashboard-col-right">
-        <div class="menu-trigger-area buttons-stack-area">
-          <!-- 1. BOTÃO DE TREINAMENTOS & AVALIAÇÃO EAD -->
-          <button class="system-help-menu-btn video-menu-btn training-menu-btn" id="openVideoCategoriesModalBtn" title="Abrir Central de Treinamentos & EAD">
-            <div class="menu-btn-icon video-btn-icon training-btn-icon">
-              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-              </svg>
-            </div>
-            <div class="menu-btn-content">
-              <span class="menu-btn-badge training-badge">CAPACITAÇÃO & APRENDIZADO</span>
-              <span class="menu-btn-title">Treinamentos</span>
-              <span class="menu-btn-desc">Vídeos tutoriais por setor e avaliações EAD</span>
-            </div>
-            <div class="menu-btn-arrow">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M5 12h14M12 5l7 7-7 7"/>
-              </svg>
-            </div>
-          </button>
-
-          <!-- 2. BOTÃO DO CATÁLOGO DE DIAGNÓSTICOS DO SISTEMA -->
-          <button class="system-help-menu-btn" id="openMenuModalBtn" title="Abrir Lista de Mensagens e Ajuda">
-            <div class="menu-btn-icon">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-                <line x1="9" y1="9" x2="15" y2="9"></line>
-                <line x1="9" y1="13" x2="13" y2="13"></line>
-              </svg>
-            </div>
-            <div class="menu-btn-content">
-              <span class="menu-btn-badge">CATÁLOGO DE DIAGNÓSTICOS <span style="color: #e2e8f0;">HotSales</span></span>
-              <span class="menu-btn-title">Mensagens / Ajuda do Sistema</span>
-              <span class="menu-btn-desc">Acesso às opções (23 opções)</span>
-            </div>
-            <div class="menu-btn-arrow">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M5 12h14M12 5l7 7-7 7"/>
-              </svg>
-            </div>
-          </button>
-        </div>
-
-        <!-- ACESSO AOS PORTAIS EXTERNOS: PORTAL RCA E SITE UNIFORT -->
-        <div class="quick-portals-area">
-          <div class="quick-portals-links">
-            <!-- LINK 1: ACESSO AO PORTAL RCA -->
-            <a href="https://unifort-ltda.github.io/portal-rca-unifort/#" target="_blank" rel="noopener noreferrer" class="portal-link-btn" title="Acessar Portal RCA Unifort">
-              <div class="portal-link-icon portal-icon-rca">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                  <circle cx="9" cy="7" r="4"></circle>
-                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                </svg>
-              </div>
-              <div class="portal-link-info">
-                <span class="portal-link-title">Acesso ao Portal RCA</span>
-                <span class="portal-link-url">Ferramentas e performance comercial</span> 
-              </div>
-              <div class="portal-link-action">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                  <polyline points="15 3 21 3 21 9"></polyline>
-                  <line x1="10" y1="14" x2="21" y2="3"></line>
-                </svg>
-              </div>
-            </a>
-
-            <!-- LINK 2: SITE UNIFORT -->
-            <a href="https://unifort.com.br/" target="_blank" rel="noopener noreferrer" class="portal-link-btn" title="Acessar Site Institucional Unifort">
-              <div class="portal-link-icon portal-icon-site">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="10"></circle>
-                  <line x1="2" y1="12" x2="22" y2="12"></line>
-                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-                </svg>
-              </div>
-              <div class="portal-link-info">
-                <span class="portal-link-title">Site Unifort</span>
-                <span class="portal-link-url">Institucional</span>
-              </div>
-              <div class="portal-link-action">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                  <polyline points="15 3 21 3 21 9"></polyline>
-                  <line x1="10" y1="14" x2="21" y2="3"></line>
-                </svg>
-              </div>
-            </a>
-          </div>
-        </div>
-
-        <!-- BARRA COMPACTA & LIMPA: INSTALAR / ATUALIZAR O APLICATIVO -->
-        <div class="site-app-install-area" id="siteAppInstallArea">
-          <div class="site-app-install-card">
-            <div class="site-app-icon-wrap">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
-                <line x1="12" y1="18" x2="12.01" y2="18"></line>
-              </svg>
-            </div>
-            <div class="site-app-text">
-              <span class="site-app-title" style="font-size: 11px;font-weight: 100;">Aplicativo Universidade Unifort</span>
-              <span class="site-app-desc" style="font-size: 10px;">— Acesso rápido no celular e computador</span>
-            </div>
-            <div class="site-app-actions">
-              <button type="button" class="btn-install-site-app" id="pwaInstallBtn" title="Instalar aplicativo no seu dispositivo">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                  <polyline points="7 10 12 15 17 10"></polyline>
-                  <line x1="12" y1="15" x2="12" y2="3"></line>
-                </svg>
-                <span>Instalar App</span>
-              </button>
-              <button type="button" class="btn-uninstall-site-app" id="pwaUninstallBtn" title="Desinstalar o aplicativo da máquina" style="display: none;">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                  <polyline points="3 6 5 6 21 6"></polyline>
-                  <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
-                </svg>
-                <span>Desinstalar</span>
-              </button>
-              <button type="button" class="btn-close-site-app" id="pwaDismissBtn" title="Ocultar esta barra">&times;</button>
-            </div>
-          </div>
-        </div>
+      <!-- Coluna da Direita: Ilustração Corporativa do Anexo -->
+      <div class="hero-media-col">
+        <img src="iconemaster.png" alt="UniFort - Crescimento e Capacitação" class="hero-illustration-img">
       </div>
+
     </div>
-  </main>
+  </section>
 
-  <!-- 1. MODAL PRINCIPAL: HUB DE SELEÇÃO DE TREINAMENTOS (3 OPÇÕES) -->
+
+
+  <!-- ==========================================================================
+       MODAL 1: HUB PRINCIPAL DE TREINAMENTOS
+       ========================================================================== -->
   <div class="modal-backdrop" id="trainingHubModal" style="display: none;">
-    <div class="modal-dialog menu-modal-dialog training-hub-dialog">
+    <div class="modal-dialog training-hub-dialog">
       <button class="modal-close" id="trainingHubCloseBtn" title="Fechar janela">&times;</button>
-
+      
       <div class="modal-header">
-        <!-- <span class="modal-badge badge-training">🎓 Universidade Unifort</span> -->
-        <h2>Central de Treinamentos</h2>
+        <span class="modal-badge badge-training">Universidade UniFort</span>
+        <h2>Central de Treinamento EAD</h2>
         <p class="modal-subtitle">Selecione o formato de capacitação que você deseja acessar:</p>
       </div>
 
       <div class="modal-body">
         <div class="training-hub-grid">
-          <!-- OPÇÃO 1: VER VÍDEOS -->
-          <div class="training-hub-card card-videos" id="hubOptionVideos">
+          
+          <!-- OPÇÃO 1: VÍDEOS -->
+          <div class="training-hub-card" id="hubOptionVideos">
             <div class="hub-card-icon-area icon-videos">
-              <svg viewBox="0 0 24 24" width="34" height="34" fill="currentColor">
+              <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor">
                 <polygon points="5 3 19 12 5 21 5 3"></polygon>
               </svg>
             </div>
-            <div class="hub-card-body">
-              <span class="hub-card-badge badge-videos">Aulas & Tutoriais</span>
-              <h3>Ver Vídeos</h3>
-              <p>Assista aos tutoriais completos em vídeo organizados por setores e tire dúvidas práticas.</p>
-            </div>
-            <div class="hub-card-action">
-              <span class="hub-btn-pill btn-pill-videos">Acessar Vídeos ↗</span>
-            </div>
+            <span class="hub-card-badge">Aulas & Tutoriais</span>
+            <h3>Ver Vídeos</h3>
+            <p>Assista aos tutoriais completos em vídeo organizados por setor e tire dúvidas do sistema.</p>
+            <span class="hub-btn-pill btn-pill-videos">Acessar Vídeos ↗</span>
           </div>
 
-          <!-- OPÇÃO 2: DOCUMENTAÇÃO (PDFs) -->
-          <div class="training-hub-card card-docs" id="hubOptionDocs">
+          <!-- OPÇÃO 2: CATÁLOGOS E CADERNOS -->
+          <div class="training-hub-card" id="hubOptionDocs">
             <div class="hub-card-icon-area icon-docs">
-              <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                 <polyline points="14 2 14 8 20 8"></polyline>
                 <line x1="16" y1="13" x2="8" y2="13"></line>
                 <line x1="16" y1="17" x2="8" y2="17"></line>
-                <polyline points="10 9 9 9 8 9"></polyline>
               </svg>
             </div>
-            <div class="hub-card-body">
-              <span class="hub-card-badge badge-docs">Manuais & PDFs</span>
-              <h3>Documentações</h3>
-              <p>Manuais de procedimentos, instruções operacionais e documentações oficiais em formato PDF.</p>
-            </div>
-            <div class="hub-card-action">
-              <span class="hub-btn-pill btn-pill-docs">Ver Documentos ↗</span>
-            </div>
+            <span class="hub-card-badge">Manuais</span>
+            <h3>PDF</h3>
+            <p>Documentos dos treinamentos em PDF</p>
+            <span class="hub-btn-pill btn-pill-docs">Ver Documentos ↗</span>
           </div>
 
           <!-- OPÇÃO 3: AVALIAÇÃO EAD -->
-          <div class="training-hub-card card-ead" id="hubOptionEad">
+          <div class="training-hub-card" id="hubOptionEad">
             <div class="hub-card-icon-area icon-ead">
-              <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M9 11l3 3L22 4"></path>
                 <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
               </svg>
             </div>
-            <div class="hub-card-body">
-              <span class="hub-card-badge badge-ead">Formulários Oficiais</span>
-              <h3>Avaliação EAD</h3>
-              <p>Lista direta com os nomes dos treinamentos que possuem avaliação EAD e link de acesso rápido.</p>
-            </div>
-            <div class="hub-card-action">
-              <span class="hub-btn-pill btn-pill-ead">Acessar EADs ↗</span>
-            </div>
+            <span class="hub-card-badge">Formulários Oficiais</span>
+            <h3>Avaliação EAD</h3>
+            <p>Lista com treinamentos que possuem avaliação oficial EAD para você responder e validar.</p>
+            <span class="hub-btn-pill btn-pill-ead">Acessar EADs ↗</span>
           </div>
+
         </div>
       </div>
     </div>
   </div>
 
-  <!-- 2. MODAL DE DOCUMENTAÇÕES EM PDF (SERÃO DEFINIDOS) -->
+  <!-- ==========================================================================
+       MODAL 2: CATÁLOGOS E CADERNOS EM PDF
+       ========================================================================== -->
   <div class="modal-backdrop" id="trainingDocsModal" style="display: none;">
-    <div class="modal-dialog menu-modal-dialog training-modal-dialog">
-      <button class="modal-close" id="trainingDocsCloseBtn" title="Fechar janela" style="display: none;">&times;</button>
-
-      <div class="modal-header">
-        <button type="button" class="btn-back-hub" id="backToHubFromDocsBtn" title="Voltar às opções de treinamento">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M19 12H5M12 19l-7-7 7-7"/>
-          </svg>
-          <span>← Opções de Treinamento</span>
-        </button>
-        <span class="modal-badge badge-docs">📄 Manuais & Procedimentos</span>
-        <h2>Documentações em PDF</h2>
-        <p class="modal-subtitle">Consulte e baixe os manuais operacionais e guias técnicos oficiais:</p>
-
-        <!-- CAMPO DE BUSCA DE DOCUMENTOS -->
-        <div class="modal-search-wrapper" style="margin-top: 12px;">
-          <div class="modal-search-box">
-            <svg class="modal-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-            <input type="text" id="docsSearchInput" placeholder="Pesquisar manuais e documentos em PDF..." autocomplete="off">
-            <button id="docsClearSearchBtn" class="modal-clear-search-btn" title="Limpar busca" style="display: none;">&times;</button>
+    <div class="modal-dialog" style="max-width: 920px;">
+      <button class="modal-close" id="trainingDocsCloseBtn" title="Fechar">&times;</button>
+      
+      <div class="modal-header" id="trainingDocsHeader">
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 8px;">
+          <button type="button" class="btn-back-hub" id="backToHubFromDocsBtn" style="margin-bottom: 0;" title="Fechar modal de catálogos">
+            ← Fechar
+          </button>
+          <button type="button" class="btn-docs-view-all" id="docsViewAllBtn" style="display: none;">
+            📚 Ver Todos os Catálogos
+          </button>
+        </div>
+        <span class="modal-badge badge-docs" id="trainingDocsBadge">Catálogos & Cadernos Oficiais</span>
+        <h2 id="trainingDocsTitle">Catálogos e Cadernos UniFort</h2>
+        <p class="modal-subtitle" id="trainingDocsSubtitle">Consulte e faça o download dos catálogos técnicos em PDF oficiais da UniFort:</p>
+        
+        <!-- Barra de Busca de Catálogos -->
+        <div class="catalog-filter-bar" id="catalogFilterBar">
+          <div class="modal-search-wrapper" style="margin-top: 0; min-width: 240px; flex-grow: 1;">
+            <div class="modal-search-box">
+              <svg class="modal-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input type="text" id="docsSearchInput" placeholder="Pesquisar Manuais" autocomplete="off">
+              <button id="docsClearSearchBtn" class="modal-clear-search-btn" style="display: none;">&times;</button>
+            </div>
           </div>
         </div>
       </div>
 
       <div class="modal-body">
-        <div class="docs-cards-list" id="docsCardsList">
-          <!-- Renderizado via JavaScript a partir de DOCS_DATA -->
-        </div>
+        <div class="docs-cards-list" id="docsCardsList"></div>
       </div>
     </div>
   </div>
 
-  <!-- 3. MODAL DE LISTA DE AVALIAÇÕES EAD (SOMENTE NOME DO VÍDEO + LINK DE ACESSO AO EAD) -->
+  <!-- ==========================================================================
+       MODAL 3: AVALIAÇÕES EAD
+       ========================================================================== -->
   <div class="modal-backdrop" id="trainingEadModal" style="display: none;">
-    <div class="modal-dialog menu-modal-dialog training-modal-dialog">
-      <button class="modal-close" id="trainingEadCloseBtn" title="Fechar janela" style="display: none;">&times;</button>
-
+    <div class="modal-dialog">
+      <button class="modal-close" id="trainingEadCloseBtn" title="Fechar">&times;</button>
+      
       <div class="modal-header">
-        <button type="button" class="btn-back-hub" id="backToHubFromEadBtn" title="Voltar às opções de treinamento">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M19 12H5M12 19l-7-7 7-7"/>
-          </svg>
-          <span>← Opções de Treinamento</span>
+        <button type="button" class="btn-back-hub" id="backToHubFromEadBtn">
+          ← Opções de Treinamento
         </button>
-        <span class="modal-badge badge-ead">📝 Avaliações Oficiais</span>
-        <h2>Avaliação EAD</h2>
+        <span class="modal-badge badge-ead">Avaliações Oficiais</span>
+        <h2>Avaliações EAD</h2>
         <p class="modal-subtitle">Selecione o treinamento realizado para responder à avaliação oficial:</p>
-
-        <!-- CAMPO DE BUSCA RÁPIDA DE AVALIAÇÃO EAD -->
-        <div class="modal-search-wrapper" style="margin-top: 12px;">
+        
+        <div class="modal-search-wrapper">
           <div class="modal-search-box">
-            <svg class="modal-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg class="modal-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <circle cx="11" cy="11" r="8"></circle>
               <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
             </svg>
             <input type="text" id="eadSearchInput" placeholder="Pesquisar avaliação EAD por nome do treinamento..." autocomplete="off">
-            <button id="eadClearSearchBtn" class="modal-clear-search-btn" title="Limpar busca" style="display: none;">&times;</button>
+            <button id="eadClearSearchBtn" class="modal-clear-search-btn" style="display: none;">&times;</button>
           </div>
         </div>
       </div>
 
       <div class="modal-body">
-        <div class="ead-assessments-list" id="eadAssessmentsList">
-          <!-- Renderizado via JavaScript: lista apenas os nomes dos vídeos que têm hasEad: true -->
-        </div>
+        <div class="ead-assessments-list" id="eadAssessmentsList"></div>
       </div>
     </div>
   </div>
 
-  <!-- 4. MODAL EXCLUSIVO DA CENTRAL DE VÍDEOS (AULAS EM VÍDEO) -->
+  <!-- ==========================================================================
+       MODAL 4: CENTRAL DE VÍDEOS COM ABAS E FILTROS
+       ========================================================================== -->
   <div class="modal-backdrop" id="videoCategoriesModal" style="display: none;">
-    <div class="modal-dialog menu-modal-dialog video-categories-dialog training-modal-dialog">
-      <button class="modal-close" id="videoCategoriesCloseBtn" title="Fechar janela" style="display: none;">&times;</button>
-
-      <div class="modal-header training-modal-header">
-        <button type="button" class="btn-back-hub" id="backToHubFromVideosBtn" title="Voltar às opções de treinamento">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M19 12H5M12 19l-7-7 7-7"/>
-          </svg>
-          <span>← Opções de Treinamento</span>
+    <div class="modal-dialog" style="max-width: 900px;">
+      <button class="modal-close" id="videoCategoriesCloseBtn" title="Fechar">&times;</button>
+      
+      <div class="modal-header">
+        <button type="button" class="btn-back-hub" id="backToHubFromVideosBtn">
+          ← Opções de Treinamento
         </button>
-        <span class="modal-badge badge-training">🎓Treinamentos</span>
-        <h2>Aulas em Vídeo</h2>
-        <p class="modal-subtitle">Selecione a categoria para assistir aos vídeos ou clique em <strong>Fazer EAD 📝</strong> no cartão para responder à avaliação:</p>
-
-        <!-- PAINEL DE CONTROLES DE VÍDEO (BUSCA E ABAS DE CATEGORIA) -->
+        <span class="modal-badge badge-training">Aulas em Vídeo</span>
+        <h2>Biblioteca de Vídeos</h2>
+        <p class="modal-subtitle">Assista aos tutoriais por categoria ou clique em <strong>Fazer EAD 📝</strong> para avaliar:</p>
+        
         <div class="training-videos-controls" id="trainingVideosControls">
-          <!-- BARRA DE PESQUISA E BOTÃO DE FILTRO RÁPIDO EAD -->
           <div class="training-controls-top-row">
-            <div class="modal-search-wrapper">
+            <div class="modal-search-wrapper" style="flex-grow: 1; margin-top: 0;">
               <div class="modal-search-box">
-                <svg class="modal-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg class="modal-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <circle cx="11" cy="11" r="8"></circle>
                   <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                 </svg>
                 <input type="text" id="videoSearchInput" placeholder="Pesquisar treinamento por título ou assunto..." autocomplete="off">
-                <button id="videoClearSearchBtn" class="modal-clear-search-btn" title="Limpar busca" style="display: none;">&times;</button>
+                <button id="videoClearSearchBtn" class="modal-clear-search-btn" style="display: none;">&times;</button>
               </div>
             </div>
 
-            <!-- BOTÃO FILTRO TOGGLE: SOMENTE COM EAD -->
-            <button type="button" class="btn-filter-only-ead" id="btnFilterOnlyEad" title="Filtrar somente vídeos que possuem avaliação EAD">
-              <span class="filter-ead-icon">📝</span>
-              <span class="filter-ead-text">Somente com EAD</span>
+            <button type="button" class="btn-filter-only-ead" id="btnFilterOnlyEad">
+              <span>📝 Somente com EAD</span>
               <span class="filter-ead-badge" id="videoCountEadBadge">1</span>
             </button>
           </div>
 
-          <!-- ABAS DE CATEGORIAS DE VÍDEOS -->
+          <!-- Abas de Categoria -->
           <div class="video-category-tabs" id="videoCategoryTabs">
             <button type="button" class="video-tab-btn active" data-videocat="all">
               Todos <span class="tab-badge" id="videoCountAll">9</span>
             </button>
             <button type="button" class="video-tab-btn" data-videocat="hotsales">
-              📱 HotSales <span class="tab-badge" id="videoCountHotsales">5</span>
+              HotSales <span class="tab-badge" id="videoCountHotsales">5</span>
             </button>
             <button type="button" class="video-tab-btn" data-videocat="marketing">
-              📢 Marketing <span class="tab-badge" id="videoCountMarketing">1</span>
+              Marketing <span class="tab-badge" id="videoCountMarketing">1</span>
             </button>
             <button type="button" class="video-tab-btn" data-videocat="logistica">
-              🚚 Logística <span class="tab-badge" id="videoCountLogistica">1</span>
+              Logística <span class="tab-badge" id="videoCountLogistica">1</span>
             </button>
             <button type="button" class="video-tab-btn" data-videocat="credito">
-              💳 Crédito <span class="tab-badge" id="videoCountCredito">1</span>
+              Crédito <span class="tab-badge" id="videoCountCredito">1</span>
             </button>
             <button type="button" class="video-tab-btn" data-videocat="institucional">
-              🏢 Institucional <span class="tab-badge" id="videoCountInstitucional">1</span>
+              Institucional <span class="tab-badge" id="videoCountInstitucional">1</span>
             </button>
           </div>
         </div>
       </div>
 
       <div class="modal-body">
-        <!-- VISTA 1: AULAS EM VÍDEO COM LINK EAD NO PRÓPRIO CARTÃO -->
+        <!-- Vista 1: Lista de Cards de Vídeo -->
         <div class="training-view-panel active" id="trainingViewVideos">
-          <div class="video-cards-list" id="videoCardsList">
-            <!-- Renderizado via JavaScript dinamicamente -->
-          </div>
+          <div class="video-cards-list" id="videoCardsList"></div>
         </div>
 
-        <!-- VISTA 2: FORMULÁRIO DE AVALIAÇÃO EAD DO ASSUNTO SELECIONADO -->
+        <!-- Vista 2: Plataforma EAD com Bloqueio de Vídeo e Avaliação Interativa -->
         <div class="training-view-panel" id="trainingViewEad" style="display: none;">
           <div class="ead-form-view-wrapper" id="eadFormViewWrapper">
-            <div class="ead-form-top-bar">
-              <button type="button" class="btn-ead-back-subjects" id="eadBackToVideosBtn" title="Voltar aos vídeos tutoriais">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M19 12H5M12 19l-7-7 7-7"/>
-                </svg>
-                <span id="eadBackBtnText">← Voltar</span>
+            
+            <!-- Barra Superior do EAD -->
+            <div class="ead-form-top-bar" style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px;">
+              <button type="button" class="btn-back-hub" id="eadBackToVideosBtn">
+                <span id="eadBackBtnText">← Voltar aos Vídeos</span>
               </button>
-
               <div class="ead-active-subject-info">
                 <span class="video-category-tag tag-hotsales" id="eadActiveSubjectBadge">HotSales</span>
-                <h4 id="eadActiveSubjectTitle">Avaliação: Uso do HotSales</h4>
+                <span id="eadActiveSubjectTitle" style="font-weight: 700; margin-left: 6px; font-size: 0.92rem;">Avaliação: Uso do HotSales</span>
               </div>
-<!-- 
-              <button type="button" class="btn-ead-watch-related" id="eadWatchRelatedVideoBtn" title="Assistir ao vídeo tutorial deste assunto">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
-                  <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                </svg>
-                <span>Ver Aula ↗</span>
-              </button> -->
             </div>
 
-            <div class="ead-forms-wrapper">
-              <!--
-                URL do Google Forms para a Avaliação EAD do Assunto Selecionado:
-                Substitua pela URL do seu formulário no Google Forms
-              -->
-              <iframe 
-                id="eadMainGoogleForms" 
-                src="https://docs.google.com/forms/d/e/1FAIpQLSc_EXAMPLE_FORMS_URL/viewform?embedded=true" 
-                title="Formulário de Avaliação EAD" 
-                frameborder="0" 
-                marginheight="0" 
-                marginwidth="0">
-                Carregando formulário EAD...
-              </iframe>
+            <!-- 1. ESTADO BLOQUEADO: Exige assistir ao vídeo antes de liberar a avaliação -->
+            <div class="ead-panel-state" id="eadLockedState" style="display: none;">
+              <div class="ead-lock-card">
+                <div class="ead-lock-header">
+                  <div class="ead-lock-icon">🔒</div>
+                  <div class="ead-lock-title-wrap">
+                    <span class="ead-lock-badge">Etapa Obrigatória: Assistir à Aula</span>
+                    <h3>Avaliação EAD Bloqueada</h3>
+                    <p>Conforme as diretrizes da Universidade UniFort, a avaliação oficial só fica disponível após a finalização da videoaula explicativa.</p>
+                  </div>
+                </div>
+
+                <!-- Player de Vídeo Embutido para assistir e desbloquear -->
+                <div class="ead-video-player-box">
+                  <div class="ead-video-aspect">
+                    <div id="eadEmbeddedYtPlayer"></div>
+                    <iframe id="eadLockedVideoIframe" src="" title="Vídeo Aula EAD" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                  </div>
+                </div>
+
+                <!-- Barra de Instruções e Status -->
+                <div class="ead-lock-status-bar" id="eadLockStatusBar">
+                  <div class="status-left">
+                    <span class="ead-status-pulse"></span>
+                    <span id="eadLockStatusText"><strong>Atenção:</strong> Assista ao vídeo explicativo até o final. A avaliação oficial será liberada e aberta automaticamente assim que o vídeo terminar.</span>
+                  </div>
+                </div>
+              </div>
             </div>
+
+            <!-- 2. ESTADO DESBLOQUEADO: Formulário Oficial no Google Forms -->
+            <div class="ead-panel-state" id="eadUnlockedState" style="display: none;">
+              <div class="ead-forms-container">
+                <div class="ead-forms-header" style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; flex-wrap: wrap; gap: 10px;">
+                  <div>
+                    <span class="quiz-badge-unlocked">🔓 Avaliação Liberada</span>
+                    <h3 style="font-size: 1.18rem; font-weight: 800; color: var(--color-navy); margin-top: 4px;">Conhecimento e Aprendizado</h3>
+                    <p style="font-size: 0.88rem; color: #64748b; margin-top: 2px;">Verifique seus conhecimentos sobre os recursos, funcionalidades e processos apresentados no treinamento.</p>
+                  </div>
+                  <a href="#" target="_blank" rel="noopener noreferrer" id="eadOpenExternalFormsBtn" class="hero-btn-green" style="padding: 9px 18px; font-size: 0.86rem; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 7px; border-radius: 6px;">
+                    <span>Abrir no Google Forms</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/>
+                    </svg>
+                  </a>
+                </div>
+                
+                <div class="ead-forms-frame-wrap" style="width: 100%; height: 720px; border-radius: 10px; overflow: hidden; border: 1.5px solid #cbd5e1; background: #ffffff; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);">
+                  <iframe 
+                    id="eadMainGoogleForms" 
+                    src="" 
+                    title="Formulário EAD Google Forms" 
+                    frameborder="0" 
+                    marginheight="0" 
+                    marginwidth="0"
+                    style="width: 100%; height: 100%; border: none;">
+                    Carregando formulário...
+                  </iframe>
+                </div>
+              </div>
+            </div>
+
           </div>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- MODAL DE MENU DE OPÇÕES (MENSAGENS / AJUDA DO SISTEMA COM PESQUISA INTELIGENTE) -->
-  <div class="modal-backdrop" id="systemHelpMenuModal" style="display: none;">
-    <div class="modal-dialog menu-modal-dialog">
-      <button class="modal-close" id="menuModalCloseBtn" title="Fechar janela">&times;</button>
-
-      <div class="modal-header">
-        <span class="modal-badge badge-conexao">Menu do Sistema</span>
-        <!-- <h2>Mensagens / Ajuda do Sistema</h2> -->
-        <p class="modal-subtitle">Selecione o diagnóstico exibido na sua tela para visualizar o passo a passo:</p>
-
-        <!-- CAMPO DE PESQUISA INTELIGENTE DENTRO DO MODAL DE MENU -->
-        <div class="modal-search-wrapper">
-          <div class="modal-search-box">
-            <svg class="modal-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- ==========================================================================
+       MODAL CORINGA: BUSCA GERAL UNIFICADA (PESQUISAR EM TODO O PORTAL)
+       ========================================================================== -->
+  <div class="modal-backdrop" id="globalSearchModal" style="display: none;">
+    <div class="modal-dialog global-search-dialog">
+      <div class="modal-header global-search-header">
+        <div class="global-search-top-bar">
+          <span class="modal-badge badge-coringa">🔍 BUSCA GERAL DO PORTAL</span>
+          <div class="global-search-top-actions">
+            <span class="global-search-esc-hint">Pressione ESC para fechar</span>
+            <button class="modal-close global-search-close-btn" id="globalSearchCloseBtn" title="Fechar Busca">&times;</button>
+          </div>
+        </div>
+        <h2>O que você procura hoje?</h2>
+        <p class="modal-subtitle">Pesquise em todo o portal: dicas e erros do HotSales, vídeos de treinamento, documentos em PDF, avaliações EAD.</p>
+        
+        <!-- Campo de Busca Principal Coringa -->
+        <div class="global-search-input-wrapper">
+          <div class="global-search-input-box">
+            <svg class="global-search-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
               <circle cx="11" cy="11" r="8"></circle>
               <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
             </svg>
-            <input type="text" id="modalSearchInput" placeholder="Digite para filtrar por mensagem, palavra-chave ou erro..." autocomplete="off">
-            <button id="modalClearSearchBtn" class="modal-clear-search-btn" title="Limpar busca" style="display: none;">&times;</button>
+            <input type="text" id="globalSearchInput" placeholder="Digite uma dúvida, erro, produto, ferramenta ou assunto..." autocomplete="off">
+            <button type="button" id="globalClearSearchBtn" class="global-clear-btn" style="display: none;" title="Limpar busca">&times;</button>
           </div>
         </div>
 
-        <!-- BARRA DE FILTROS E ORGANIZAÇÃO POR TIPO DO CARTÃO NO MODAL (SEM VÍDEO) -->
+        <div class="global-filter-pills" id="globalFilterPills" style="display: none;"></div>
+      </div>
+
+      <div class="modal-body global-search-body" id="globalSearchBody" style="display: none;">
+        <!-- Status / Contagem de Resultados -->
+        <div class="global-search-status-bar" id="globalSearchStatusBar" style="display: none;">
+          <span id="globalSearchSummaryText">Exibindo resultados</span>
+        </div>
+
+        <!-- Container de Resultados Dinâmicos -->
+        <div class="global-results-list" id="globalSearchResultsList"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAL 5: DIAGNÓSTICOS, MENSAGENS E AJUDA DO SISTEMA
+       ========================================================================== -->
+  <div class="modal-backdrop" id="systemHelpMenuModal" style="display: none;">
+    <div class="modal-dialog">
+      <button class="modal-close" id="menuModalCloseBtn" title="Fechar">&times;</button>
+      
+      <div class="modal-header">
+        <span class="modal-badge badge-conexao">Suporte do Sistema</span>
+        <h2>Mensagens / Ajuda do HotSales</h2>
+        <p class="modal-subtitle">Selecione o diagnóstico exibido na tela para ver o passo a passo de solução:</p>
+        
+        <div class="modal-search-wrapper">
+          <div class="modal-search-box">
+            <svg class="modal-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="modalSearchInput" placeholder="Digite para filtrar mensagem, código ou palavra-chave..." autocomplete="off">
+            <button id="modalClearSearchBtn" class="modal-clear-search-btn" style="display: none;">&times;</button>
+          </div>
+        </div>
+
         <div class="modal-filter-organize-row">
           <div class="category-filters-pills" id="modalCategoryFilters">
             <button type="button" class="cat-pill-btn active" data-category="todos">
@@ -596,28 +549,28 @@
           </div>
 
           <div class="organize-sort-row">
-            <span class="sort-label">Organizar lista:</span>
-            <select id="sortOrderSelect" class="sort-select" title="Escolha como organizar a lista de opções">
+            <span>Organizar:</span>
+            <select id="sortOrderSelect" class="sort-select">
+              <option value="type" selected>Por Categoria</option>
               <option value="alpha">Ordem Alfabética (A-Z)</option>
-              <option value="type">Por Tipo (Dica, Conexão...)</option>
             </select>
           </div>
         </div>
       </div>
 
       <div class="modal-body">
-        <div class="menu-options-list" id="menuOptionsList">
-          <!-- Renderizado via JS em ordem alfabética de A a Z -->
-        </div>
+        <div class="menu-options-list" id="menuOptionsList"></div>
       </div>
     </div>
   </div>
 
-  <!-- MODAL DE SOLUÇÃO (DESIGN EM VIDRO JATEADO AZUL PETRÓLEO COM FEIXE FINO CIRCULANDO EXCLUSIVAMENTE NA BORDA) -->
+  <!-- ==========================================================================
+       MODAL 6: DETALHES DA SOLUÇÃO PASSO A PASSO
+       ========================================================================== -->
   <div class="modal-backdrop" id="solutionModal" style="display: none;">
     <div class="modal-dialog">
-      <button class="modal-close" id="modalCloseBtn" title="Fechar janela">&times;</button>
-
+      <button class="modal-close" id="modalCloseBtn" title="Fechar">&times;</button>
+      
       <div class="modal-header">
         <span class="modal-badge" id="modalCategory">Categoria</span>
         <h2 id="modalTitle">Título do Problema</h2>
@@ -625,12 +578,10 @@
       </div>
 
       <div class="modal-body">
-        <!-- PRÉVIA VISUAL DO ERRO NO MODAL -->
-        <div class="modal-visual-preview" id="modalVisualPreview">
-          <!-- Renderizado via JS -->
-        </div>
+        <!-- Prévia Visual do Erro -->
+        <div class="modal-visual-preview" id="modalVisualPreview"></div>
 
-        <!-- MENSAGEM DE AVISO/RESUMO -->
+        <!-- Aviso / Resumo -->
         <div class="notice-box" id="modalNoticeBox">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <circle cx="12" cy="12" r="10"></circle>
@@ -640,84 +591,306 @@
           <span id="modalNoticeText">Informação sobre a causa provável</span>
         </div>
 
-        <!-- CAUSAS PROVÁVEIS (COLAPSO / EXPANSÃO COM CLIQUE) -->
-        <div class="solution-section causes-section-collapsible" id="causesSection">
-          <button type="button" class="causes-accordion-btn" id="causesToggleBtn" onclick="toggleCausesSection(event)" aria-expanded="false" title="Clique para ver ou ocultar as possíveis causas">
+        <!-- Possíveis Causas Recolhíveis -->
+        <div class="causes-section-collapsible" id="causesSection">
+          <button type="button" class="causes-accordion-btn" id="causesToggleBtn" onclick="toggleCausesSection(event)" aria-expanded="false">
             <span class="causes-title-wrap">
-              <span class="causes-pin-icon">📌</span>
-              <span class="causes-label">Possíveis Causas:</span>
-              <span class="causes-status-hint" id="causesStatusHint">(clique para ver)</span>
+              <span>📌</span>
+              <!-- <span>Possíveis Causas:</span>
+              <span class="causes-status-hint" id="causesStatusHint">(clique para ver)</span> -->
             </span>
-            <span class="causes-chevron-icon" id="causesChevron">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="6 9 12 15 18 9"></polyline>
-              </svg>
-            </span>
+            <span id="causesChevron">▼</span>
           </button>
           <div class="causes-content-box" id="causesContentBox" style="display: none;">
             <ul class="styled-list" id="modalCausesList"></ul>
           </div>
         </div>
 
-        <!-- PASSO A PASSO LIMPO COM LÂMPADA ANIMADA E DESIGN DE BOTÃO SITE HOTSALES -->
+        <!-- Passo a Passo de Solução -->
         <div class="solution-section" id="stepsSection">
           <div class="steps-header-row">
-            <h4><span class="glowing-bulb">💡</span> Passo a Passo de Solução:</h4>
-            <button type="button" class="youtube-tutorial-btn" id="modalYoutubeBtn" style="display: none;" title="Assistir ao vídeo tutorial no YouTube em tela cheia">
-              <svg class="youtube-btn-icon" viewBox="0 0 24 24" width="22" height="22">
-                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814z" fill="#ff0000"/>
-                <polygon points="9.545,8.432 15.818,12 9.545,15.568" fill="#ffffff"/>
-              </svg>
+            <h4>💡 Passo a Passo da Solução:</h4>
+            <button type="button" class="youtube-tutorial-btn" id="modalYoutubeBtn" style="display: none;">
               <span>Assistir Vídeo (YouTube) ↗</span>
             </button>
           </div>
           <ol class="clean-numbered-list" id="modalStepsList"></ol>
         </div>
-
-        <!-- BLOCO DE DOWNLOAD DO APLICATIVO NO MODAL (EXIBIDO APENAS NOS MODAIS DE SINCRONIZAÇÃO E BANCO DE DADOS) -->
-        <!-- <div class="modal-app-download-banner">
-          <span class="download-banner-title">Acessar lojas para atualizar ou baixar o app:</span>
-          <div class="modal-download-buttons">
-            <a href="https://play.google.com/store/apps/details?id=br.com.dynamicssales.dynamicssales&pcampaignid=web_share" target="_blank" rel="noopener" class="modal-store-btn btn-play-store">
-              Google Play Store ↗
-            </a>
-            <a href="https://apps.apple.com/br/app/hotsales/id1413947343" target="_blank" rel="noopener" class="modal-store-btn btn-apple-store">
-              Apple App Store ↗
-            </a>
-          </div>
-        </div> -->
       </div>
     </div>
   </div>
 
-  <!-- MODAL DE VÍDEO TUTORIAL EM TELA CHEIA (YOUTUBE) -->
+  <!-- ==========================================================================
+       MODAL 7: PLAYER DE VÍDEO TUTORIAL EM TELA CHEIA (YOUTUBE)
+       ========================================================================== -->
   <div class="video-fullscreen-modal" id="videoFullscreenModal" style="display: none;">
     <div class="video-fullscreen-dialog">
       <div class="video-fullscreen-header">
         <div class="video-header-title">
-          <svg class="youtube-btn-icon" viewBox="0 0 24 24" width="22" height="22">
-            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814z" fill="#ff0000"/>
-            <polygon points="9.545,8.432 15.818,12 9.545,15.568" fill="#ffffff"/>
-          </svg>
-          <span id="videoFullscreenTitle" style="margin-left: 8px; font-weight: 700; font-size: 0.95rem; color: #fff;">Vídeo Tutorial</span>
+          <span>Vídeo Tutorial</span>
+          <span id="videoFullscreenTitle" style="color: #94a3b8; font-weight: 500; font-size: 0.85rem;"></span>
         </div>
         <div class="video-header-actions">
-          <button type="button" class="btn-jump-ead" id="playerJumpEadBtn" title="Ir diretamente para a avaliação EAD sem precisar assistir ao vídeo">
-            📝 Fazer EAD Agora
-          </button>
-          <a href="https://youtu.be/HvAo73OVPlY" target="_blank" rel="noopener" id="videoExternalYtLink" class="btn-open-external-yt" title="Abrir vídeo em tela cheia">
-            Abrir Vídeo ↗
-          </a>
-          <button type="button" class="video-close-btn" onclick="closeVideoModal()" title="Fechar janela">&times;</button>
+          <button type="button" class="btn-jump-ead" id="playerJumpEadBtn">📝 Fazer EAD</button>
+          <a href="#" target="_blank" rel="noopener" id="videoExternalYtLink" class="btn-open-external-yt">Abrir no YouTube ↗</a>
+          <button type="button" class="video-close-btn" onclick="closeVideoModal()">&times;</button>
         </div>
       </div>
       <div class="video-iframe-wrap">
-        <iframe id="fullscreenVideoIframe" src="" title="Vídeo Tutorial do YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe>
+        <iframe id="fullscreenVideoIframe" src="" title="Vídeo Tutorial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
       </div>
     </div>
   </div>
 
-  <!-- BOTÃO FLUTUANTE VOLTAR AO TOPO -->
+  <!-- ==========================================================================
+       MODAL EXTRA 8: CALCULADORA DE METAS DO VENDEDOR / RCA
+       ========================================================================== -->
+  <div class="modal-backdrop" id="calculatorModal" style="display: none;">
+    <div class="modal-dialog" style="max-width: 580px;">
+      <button class="modal-close" id="calculatorCloseBtn" title="Fechar">&times;</button>
+      
+      <div class="modal-header">
+        <span class="modal-badge badge-conexao">Gestão de Vendas</span>
+        <h2>Calculadora de Meta Diária</h2>
+        <p class="modal-subtitle">Calcule o ritmo necessário para atingir seus objetivos de vendas no mês:</p>
+      </div>
+
+      <div class="modal-body">
+        <div class="calc-grid">
+          <div class="calc-field-group">
+            <label for="calcMetaTotal">Meta do Mês (R$):</label>
+            <input type="number" id="calcMetaTotal" placeholder="Ex: 50000" value="50000">
+          </div>
+          <div class="calc-field-group">
+            <label for="calcVendasAtuais">Vendas Realizadas (R$):</label>
+            <input type="number" id="calcVendasAtuais" placeholder="Ex: 22000" value="22000">
+          </div>
+          <div class="calc-field-group">
+            <label for="calcDiasTotais">Dias Úteis no Mês:</label>
+            <input type="number" id="calcDiasTotais" placeholder="Ex: 22" value="22">
+          </div>
+          <div class="calc-field-group">
+            <label for="calcDiasTrabalhados">Dias Úteis Trabalhados:</label>
+            <input type="number" id="calcDiasTrabalhados" placeholder="Ex: 10" value="10">
+          </div>
+        </div>
+
+        <button type="button" class="hero-btn-green" id="btnCalcularMeta" style="width: 100%; margin-bottom: 14px;">
+          Calcular Resultados
+        </button>
+
+        <div class="calc-result-box" id="calcResultBox">
+          <div class="calc-result-row">
+            <span class="calc-result-label">Atingimento Atual:</span>
+            <span class="calc-result-val highlight-green" id="resAtingimento">44,0%</span>
+          </div>
+          <div class="calc-result-row">
+            <span class="calc-result-label">Saldo Restante a Vender:</span>
+            <span class="calc-result-val" id="resSaldoRestante">R$ 28.000,00</span>
+          </div>
+          <div class="calc-result-row">
+            <span class="calc-result-label">Dias Úteis Restantes:</span>
+            <span class="calc-result-val" id="resDiasRestantes">12 dias</span>
+          </div>
+          <div class="calc-result-row">
+            <span class="calc-result-label">Meta Diária Necessária:</span>
+            <span class="calc-result-val highlight-green" id="resMetaDiaria">R$ 2.333,33 / dia</span>
+          </div>
+          <div class="calc-result-row">
+            <span class="calc-result-label">Projeção no Ritmo Atual:</span>
+            <span class="calc-result-val" id="resProjecao">R$ 48.400,00 (96,8%)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAL EXTRA 9: NOSSAS FILIAIS
+       ========================================================================== -->
+  <div class="modal-backdrop" id="filiaisModal" style="display: none;">
+    <div class="modal-dialog" style="max-width: 680px;">
+      <button class="modal-close" id="filiaisCloseBtn" title="Fechar">&times;</button>
+      
+      <div class="modal-header">
+        <span class="modal-badge badge-training">Presença UniFort</span>
+        <h2>Nossas Filiais & Centros de Distribuição</h2>
+        <p class="modal-subtitle">Conheça as unidades de atendimento e distribuição da UniFort:</p>
+      </div>
+
+      <div class="modal-body">
+        <div class="filiais-grid">
+          <div class="filial-card">
+            <span class="filial-badge">Matriz</span>
+            <h4 class="filial-name">UniFort Matriz</h4>
+            <p class="filial-info">Atendimento central, suporte administrativo e comercial integrado.</p>
+            <p class="filial-info" style="font-weight: 600; color: #16375c; margin-top: 4px;">📞 Central: (31) 3333-0000</p>
+          </div>
+          <div class="filial-card">
+            <span class="filial-badge">Centro de Distribuição</span>
+            <h4 class="filial-name">CD Logístico Principal</h4>
+            <p class="filial-info">Expedição automatizada, gestão de frotas e entrega ágil para todo o estado.</p>
+            <p class="filial-info" style="font-weight: 600; color: #16375c; margin-top: 4px;">🚚 Logística Unificada</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAL EXTRA 10: DIVULGAÇÕES & COMUNICADOS
+       ========================================================================== -->
+  <div class="modal-backdrop" id="divulgacoesModal" style="display: none;">
+    <div class="modal-dialog" style="max-width: 640px;">
+      <button class="modal-close" id="divulgacoesCloseBtn" title="Fechar">&times;</button>
+      
+      <div class="modal-header">
+        <span class="modal-badge badge-docs">Mural de Notícias</span>
+        <h2>Divulgações & Comunicados</h2>
+        <p class="modal-subtitle">Fique por dentro das últimas atualizações da Universidade UniFort:</p>
+      </div>
+
+      <div class="modal-body">
+        <div class="divulgacoes-list">
+          <div class="divulgacao-item">
+            <div class="divulgacao-header">
+              <h4 class="divulgacao-title">🚀 Novo Portal Universidade UniFort no ar!</h4>
+              <span class="divulgacao-date">Outubro / 2026</span>
+            </div>
+            <p class="divulgacao-text">A plataforma foi completamente repaginada com layout corporativo moderno, navegação ágil e visual profissional para facilitar seu dia a dia.</p>
+          </div>
+
+          <div class="divulgacao-item">
+            <div class="divulgacao-header">
+              <h4 class="divulgacao-title">📱 Atualização HotSales recomendada</h4>
+              <span class="divulgacao-date">Outubro / 2026</span>
+            </div>
+            <p class="divulgacao-text">Acesse a Google Play Store ou App Store e certifique-se de manter seu aplicativo atualizado para evitar inconsistências de sincronização.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAL DE ACESSO RÁPIDO / PERFIL (HEADER)
+       ========================================================================== -->
+  <div class="modal-backdrop" id="profileModal" style="display: none;">
+    <div class="modal-dialog" style="max-width: 440px;">
+      <button class="modal-close" id="profileCloseBtn" title="Fechar">&times;</button>
+      
+      <div class="modal-header">
+        <span class="modal-badge badge-training">Acesso do Usuário</span>
+        <h2>Portais & Sistemas</h2>
+        <p class="modal-subtitle">Acesso direto às plataformas corporativas:</p>
+      </div>
+
+      <div class="modal-body portal-links-body">
+        <a href="https://webunifort.hotsales.com.br/#/login" target="_blank" rel="noopener" class="portal-link-card card-theme-navy">
+          <div class="portal-link-icon-wrap icon-wrap-navy">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10z"></path>
+            </svg>
+          </div>
+          <div class="portal-link-info">
+            <h4>HotSales Versão Web</h4>
+            <p>Acesse pedidos e cadastros direto pelo navegador</p>
+          </div>
+          <span class="portal-link-arrow">↗</span>
+        </a>
+
+        <a href="https://unifort-ltda.github.io/portal-rca-unifort/#" target="_blank" rel="noopener" class="portal-link-card card-theme-green">
+          <div class="portal-link-icon-wrap icon-wrap-green">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+          </div>
+          <div class="portal-link-info">
+            <h4>Portal RCA UniFort</h4>
+            <p>Indicadores comerciais e desempenho de vendas</p>
+          </div>
+          <span class="portal-link-arrow">↗</span>
+        </a>
+
+        <a href="https://unifort.com.br/" target="_blank" rel="noopener" class="portal-link-card card-theme-navy">
+          <div class="portal-link-icon-wrap icon-wrap-navy">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+          </div>
+          <div class="portal-link-info">
+            <h4>Site Institucional UniFort</h4>
+            <p>Portal oficial da empresa e catálogo de produtos</p>
+          </div>
+          <span class="portal-link-arrow">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MODAIS PWA (IOS, AJUDA E DESINSTALAÇÃO)
+       ========================================================================== -->
+  <div class="modal-backdrop" id="pwaIosModal" style="display: none;">
+    <div class="modal-dialog" style="max-width: 440px; padding: 24px; text-align: center;">
+      <button class="modal-close" id="pwaIosCloseBtn" title="Fechar">&times;</button>
+      <div style="font-size: 2.2rem; margin-bottom: 8px;">📲</div>
+      <h3 style="font-size: 1.15rem; font-weight: 800; color: #16375c; margin-bottom: 6px;">Instalar no iPhone / iPad</h3>
+      <p style="font-size: 0.85rem; color: #64748b; line-height: 1.45; margin-bottom: 16px;">
+        Para adicionar este aplicativo à sua tela inicial do Safari:
+      </p>
+      <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px; text-align: left; font-size: 0.82rem; color: #1e293b; display: flex; flex-direction: column; gap: 8px;">
+        <div>1. Toque no botão de <strong>Compartilhar</strong> (ícone do quadrado com a seta para cima) na barra do Safari.</div>
+        <div>2. Role para baixo e selecione <strong>"Adicionar à Tela de Início"</strong>.</div>
+        <div>3. Toque em <strong>"Adicionar"</strong> no canto superior direito.</div>
+      </div>
+      <button type="button" class="hero-btn-green" id="pwaIosUnderstoodBtn" style="margin-top: 16px; width: 100%;">Entendi</button>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="pwaUninstallModal" style="display: none;">
+    <div class="modal-dialog" style="max-width: 460px; padding: 24px;">
+      <button class="modal-close" id="pwaUninstallCloseBtn" title="Fechar">&times;</button>
+      <div style="font-size: 2rem; text-align: center; margin-bottom: 6px;">🗑️</div>
+      <h3 style="font-size: 1.18rem; font-weight: 800; color: #16375c; text-align: center; margin-bottom: 6px;">Remover Aplicativo da Máquina</h3>
+      <p style="font-size: 0.85rem; color: #64748b; text-align: center; line-height: 1.45; margin-bottom: 14px;">
+        Para remover o aplicativo do seu computador com segurança:
+      </p>
+      <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px; font-size: 0.82rem; color: #1e293b; display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px;">
+        <div>1. No canto superior direito desta janela, clique nos <strong>três pontinhos (...)</strong>.</div>
+        <div>2. Clique em <strong>"Desinstalar Universidade UniFort..."</strong> e confirme.</div>
+      </div>
+      <div style="display: flex; gap: 10px; justify-content: flex-end;">
+        <button type="button" id="pwaUninstallCancelBtn" style="padding: 8px 16px; background: #e2e8f0; border-radius: 6px; font-weight: 600; font-size: 0.84rem; cursor: pointer;">Fechar</button>
+        <button type="button" id="pwaUninstallConfirmBtn" style="padding: 8px 16px; background: #ef4444; color: #fff; border-radius: 6px; font-weight: 700; font-size: 0.84rem; cursor: pointer;">Limpar Caches</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="pwaInstallHelpModal" style="display: none;">
+    <div class="modal-dialog" style="max-width: 500px; padding: 24px;">
+      <button class="modal-close" id="pwaInstallHelpCloseBtn" title="Fechar">&times;</button>
+      <div style="font-size: 2rem; text-align: center; margin-bottom: 6px;">📲</div>
+      <h3 style="font-size: 1.2rem; font-weight: 800; color: #16375c; text-align: center; margin-bottom: 6px;">Como Instalar o Aplicativo</h3>
+      <p style="font-size: 0.85rem; color: #64748b; text-align: center; margin-bottom: 14px;">
+        Siga as instruções conforme seu navegador:
+      </p>
+      <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px; font-size: 0.82rem; color: #1e293b; display: flex; flex-direction: column; gap: 10px;">
+        <div><strong>💻 No Computador (Chrome ou Edge):</strong> Clique no ícone de computador com seta ⬇ na barra de endereço ou nos 3 pontinhos &gt; Instalar aplicativo.</div>
+        <div><strong>📱 No Celular Android (Chrome):</strong> Toque nos 3 pontinhos &gt; Adicionar à tela inicial ou Instalar aplicativo.</div>
+        <div><strong>🍎 No iPhone (Safari):</strong> Toque no ícone Compartilhar &gt; Adicionar à Tela de Início.</div>
+      </div>
+      <button type="button" id="pwaInstallHelpOkBtn" class="hero-btn-green" style="margin-top: 16px; width: 100%;">Entendi</button>
+    </div>
+  </div>
+
+  <!-- Botão Flutuante Voltar ao Topo -->
   <div class="fab-container">
     <button class="fab-btn" id="scrollTopBtn" title="Voltar ao topo" style="display: none;">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -726,135 +899,30 @@
     </button>
   </div>
 
-  <!-- RODAPÉ DA PÁGINA -->
-  <footer class="app-footer">
-    <div class="container footer-content">
-      <div class="footer-left">
-        <p>&copy; 2026 UniFort - Todos os direitos reservados.</p>
-      </div>
+  <!-- Container de Toasts -->
+  <div id="toastContainer" class="toast-container"></div>
 
-      <!-- LINKS DE DOWNLOAD NO RODAPÉ -->
-      <!-- <div class="footer-app-links">
-        <span>Baixar App:</span>
-        <a href="https://play.google.com/store/apps/details?id=br.com.dynamicssales.dynamicssales&pcampaignid=web_share" target="_blank" rel="noopener">Google Play ↗</a>
-        <span>|</span>
-        <a href="https://apps.apple.com/br/app/hotsales/id1413947343" target="_blank" rel="noopener">App Store ↗</a>
-      </div> -->
+  <!-- ==========================================================================
+       RODAPÉ CORPORATIVO AZUL
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <!-- <img src="assets/brand_logo_header.png" alt="UniFort Universidade" class="footer-brand-logo"> -->
+        <span class="footer-copyright">&copy; 2026 UniFort - Todos os direitos reservados.</span>
+      </div>
+      <div class="footer-links">
+        <!-- <a href="https://unifort.com.br/" target="_blank" rel="noopener" class="footer-link">Site Institucional</a> -->
+        <!-- <a href="https://unifort-ltda.github.io/portal-rca-unifort/#" target="_blank" rel="noopener" class="footer-link">Portal RCA</a> -->
+        <!-- <a href="https://webunifort.hotsales.com.br/#/login" target="_blank" rel="noopener" class="footer-link">HotSales Web</a> -->
+      </div>
     </div>
   </footer>
 
-    <!-- MODAL DE INSTRUÇÃO DE INSTALAÇÃO NO IOS (IPHONE / IPAD) -->
-  <div class="modal-backdrop" id="pwaIosModal" style="display: none;">
-    <div class="modal-dialog pwa-ios-dialog" style="max-width: 440px; text-align: center; padding: 24px;">
-      <button class="modal-close" id="pwaIosCloseBtn" title="Fechar">&times;</button>
-      <div style="font-size: 2.5rem; margin-bottom: 12px;">📲</div>
-      <h3 style="font-size: 1.15rem; font-weight: 700; color: #fff; margin-bottom: 8px;">Instalar no iPhone / iPad</h3>
-      <p style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.45; margin-bottom: 16px;">
-        Para adicionar este aplicativo à sua tela inicial:
-      </p>
-      <div style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: 10px; padding: 14px; text-align: left; font-size: 0.82rem; color: #f1f5f9; display: flex; flex-direction: column; gap: 10px;">
-        <div>1. Toque no botão de <strong>Compartilhar</strong> (ícone do quadrado com a seta para cima <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: -2px;"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path><polyline points="16 6 12 2 8 6"></polyline><line x1="12" y1="2" x2="12" y2="15"></line></svg>) na barra do Safari.</div>
-        <div>2. Role a lista para baixo e selecione <strong>"Adicionar à Tela de Início"</strong> (ícone com sinal de mais <strong>[+]</strong>).</div>
-        <div>3. Toque em <strong>"Adicionar"</strong> no canto superior direito.</div>
-      </div>
-      <button type="button" class="btn-install-site-app" id="pwaIosUnderstoodBtn" style="margin-top: 18px; width: 100%; justify-content: center;">Entendi</button>
-    </div>
-  </div>
+  <!-- API Oficial do YouTube para Rastreamento de Conclusão de Vídeo -->
+  <script src="https://www.youtube.com/iframe_api"></script>
 
-  <!-- MODAL DE DESINSTALAÇÃO DO APLICATIVO -->
-  <div class="modal-backdrop" id="pwaUninstallModal" style="display: none;">
-    <div class="modal-dialog pwa-uninstall-dialog" style="max-width: 480px; padding: 24px; text-align: left;">
-      <button class="modal-close" id="pwaUninstallCloseBtn" title="Fechar">&times;</button>
-      <div style="font-size: 2.2rem; text-align: center; margin-bottom: 6px;">🗑️</div>
-      <h3 style="font-size: 1.18rem; font-weight: 700; color: #fff; text-align: center; margin-bottom: 6px;">Remover Aplicativo da sua Máquina</h3>
-      <p style="font-size: 0.84rem; color: #cbd5e1; text-align: center; line-height: 1.45; margin-bottom: 14px;">
-        Por segurança do sistema operacional (Windows/Android), navegadores bloqueiam exclusão automática de softwares. Para remover do seu computador:
-      </p>
-      
-      <div style="background: rgba(15, 23, 42, 0.7); border: 1.5px solid rgba(0, 188, 255, 0.4); border-radius: 12px; padding: 14px 16px; margin-bottom: 16px; font-size: 0.83rem; color: #f1f5f9; display: flex; flex-direction: column; gap: 10px;">
-        <div style="display: flex; align-items: flex-start; gap: 8px;">
-          <span style="background: #00bcff; color: #03173d; font-weight: 800; border-radius: 50%; width: 22px; height: 22px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 0.75rem;">1</span>
-          <div>No canto superior direito desta janela, clique nos <strong>três pontinhos (...)</strong> ao lado dos botões de minimizar e fechar.</div>
-        </div>
-        <div style="display: flex; align-items: flex-start; gap: 8px;">
-          <span style="background: #00bcff; color: #03173d; font-weight: 800; border-radius: 50%; width: 22px; height: 22px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 0.75rem;">2</span>
-          <div>Clique em <strong>"Desinstalar Universidade Unifort..."</strong> e confirme em <strong>"Remover"</strong>.</div>
-        </div>
-        <div style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 8px; font-size: 0.78rem; color: #94a3b8;">
-          💡 <em>Ou no Windows:</em> Menu Iniciar &gt; pesquise <strong>Universidade Unifort</strong> &gt; clique com botão direito &gt; <strong>Desinstalar</strong>.
-        </div>
-      </div>
-
-      <div style="display: flex; gap: 10px; justify-content: flex-end;">
-        <button type="button" class="btn-cancel-uninstall" id="pwaUninstallCancelBtn" style="padding: 9px 16px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; color: #e2e8f0; font-weight: 600; cursor: pointer; font-size: 0.84rem;">Fechar</button>
-        <button type="button" class="btn-confirm-uninstall" id="pwaUninstallConfirmBtn" style="padding: 9px 16px; background: linear-gradient(135deg, #ef4444 0%, #b91c1c 100%); border: none; border-radius: 8px; color: #ffffff; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; font-size: 0.84rem;">Limpar Caches & Ocultar</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- MODAL DE AJUDA / GUIA DE INSTALAÇÃO DO APP (QUANDO O PROMPT AUTOMÁTICO NÃO É DISPARADO PELO NAVEGADOR) -->
-  <div class="modal-backdrop" id="pwaInstallHelpModal" style="display: none;">
-    <div class="modal-dialog pwa-install-help-dialog" style="max-width: 520px; padding: 24px; text-align: left;">
-      <button class="modal-close" id="pwaInstallHelpCloseBtn" title="Fechar">&times;</button>
-      <div style="font-size: 2.2rem; text-align: center; margin-bottom: 6px;">📲</div>
-      <h3 style="font-size: 1.22rem; font-weight: 700; color: #fff; text-align: center; margin-bottom: 6px;">Como Instalar o Aplicativo</h3>
-      <p style="font-size: 0.86rem; color: #cbd5e1; text-align: center; line-height: 1.45; margin-bottom: 16px;">
-        Siga as instruções abaixo de acordo com seu dispositivo ou navegador:
-      </p>
-
-      <!-- AVISO DE CONEXÃO SEGURA HTTPS (CASO O SITE NÃO ESTEJA EM HTTPS) -->
-      <div id="pwaHttpsAlertBox" style="display: none; background: rgba(239, 68, 68, 0.15); border: 1.5px solid #ef4444; border-radius: 10px; padding: 12px 14px; margin-bottom: 14px; font-size: 0.82rem; color: #fecaca; line-height: 1.45;">
-        <strong>⚠️ Importante sobre a Hospedagem (Certificado SSL / HTTPS):</strong><br>
-        O Google Chrome e demais navegadores exigem que a página esteja hospedada com <strong>HTTPS://</strong> (cadeado seguro ativado) para permitir a instalação como aplicativo na máquina. Caso o endereço esteja em <code>http://</code> ou IP puro, habilite o certificado SSL no seu servidor.
-      </div>
-
-      <div class="pwa-help-steps-list" style="display: flex; flex-direction: column; gap: 12px;">
-        <!-- OPÇÃO 1: NO COMPUTADOR / NOTEBOOK (CHROME OU EDGE) -->
-        <div style="background: rgba(15, 23, 42, 0.7); border: 1px solid rgba(0, 188, 255, 0.35); border-radius: 10px; padding: 12px 14px;">
-          <div style="font-weight: 700; color: #00bcff; font-size: 0.9rem; margin-bottom: 6px; display: flex; align-items: center; gap: 6px;">
-            💻 No Computador (Google Chrome ou Edge)
-          </div>
-          <ol style="margin: 0; padding-left: 18px; font-size: 0.82rem; color: #e2e8f0; line-height: 1.45;">
-            <li>Olhe na <strong>barra de endereço</strong> do navegador (onde fica o link do site, no canto direito).</li>
-            <li>Clique no ícone de <strong>computador com seta para baixo ⬇</strong> ou <strong>[+]</strong> ("Instalar Universidade Unifort").</li>
-            <li>Ou clique nos <strong>3 pontinhos (⋮)</strong> no canto superior do navegador &gt; <em>Salvar e compartilhar</em> &gt; <strong>Instalar página como aplicativo...</strong></li>
-          </ol>
-        </div>
-
-        <!-- OPÇÃO 2: NO CELULAR ANDROID -->
-        <div style="background: rgba(15, 23, 42, 0.7); border: 1px solid rgba(34, 197, 94, 0.35); border-radius: 10px; padding: 12px 14px;">
-          <div style="font-weight: 700; color: #4ade80; font-size: 0.9rem; margin-bottom: 6px; display: flex; align-items: center; gap: 6px;">
-            📱 No Celular Android (Chrome)
-          </div>
-          <ol style="margin: 0; padding-left: 18px; font-size: 0.82rem; color: #e2e8f0; line-height: 1.45;">
-            <li>Toque nos <strong>3 pontinhos (⋮)</strong> no canto superior direito do Chrome.</li>
-            <li>Selecione <strong>"Instalar aplicativo"</strong> ou <strong>"Adicionar à tela inicial"</strong>.</li>
-            <li>Confirme em <strong>"Instalar"</strong>. O ícone aparecerá junto aos seus aplicativos.</li>
-          </ol>
-        </div>
-
-        <!-- OPÇÃO 3: NO IPHONE / IPAD (SAFARI) -->
-        <div style="background: rgba(15, 23, 42, 0.7); border: 1px solid rgba(168, 85, 247, 0.35); border-radius: 10px; padding: 12px 14px;">
-          <div style="font-weight: 700; color: #c084fc; font-size: 0.9rem; margin-bottom: 6px; display: flex; align-items: center; gap: 6px;">
-            🍎 No iPhone / iPad (Safari)
-          </div>
-          <ol style="margin: 0; padding-left: 18px; font-size: 0.82rem; color: #e2e8f0; line-height: 1.45;">
-            <li>Toque no botão de <strong>Compartilhar</strong> (ícone do quadrado com a seta para cima).</li>
-            <li>Role a lista para baixo e toque em <strong>"Adicionar à Tela de Início"</strong>.</li>
-            <li>Toque em <strong>"Adicionar"</strong> no canto superior direito.</li>
-          </ol>
-        </div>
-      </div>
-
-      <div style="margin-top: 16px; display: flex; justify-content: flex-end;">
-        <button type="button" id="pwaInstallHelpOkBtn" style="padding: 10px 20px; background: linear-gradient(135deg, #00bcff 0%, #0077b6 100%); border: none; border-radius: 8px; color: #03173d; font-weight: 700; font-size: 0.88rem; cursor: pointer;">Entendi, fechar</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- CONTAINER DE TOASTS DE NOTIFICAÇÃO PWA -->
-  <div id="toastContainer" class="toast-container"></div>
-
-  <script src="app.js?v=1792784246"></script>
+  <!-- Script Principal da Aplicação -->
+  <script src="app.js?v=2.0"></script>
 </body>
 </html>

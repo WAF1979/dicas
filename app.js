@@ -26,10 +26,10 @@ const HELP_DATA = [
     subtitle: 'Passos fundamentais para conferir a versão e instalar atualizações na loja',
     previewType: 'checklist-card',
     problemNotice: 'Grande parte das instabilidades temporárias são resolvidas ao garantir que o app está na versão mais recente.',
-    causes: [
-      'Aplicativo utilizando uma versão antiga ou cache desatualizado.',
-      'Novas correções de sistema ainda não aplicadas no seu smartphone.'
-    ],
+    // causes: [
+    //   'Aplicativo utilizando uma versão antiga ou cache desatualizado.',
+    //   'Novas correções de sistema ainda não aplicadas no seu smartphone.'
+    // ],
     suggestions: [
       '**Verifique na loja:** Acesse a [Play Store](https://play.google.com/store/apps/details?id=br.com.dynamicssales.dynamicssales&pcampaignid=web_share) ou [App Store](https://apps.apple.com/br/app/hotsales/id1413947343) e confira se há uma versão mais recente.',
       '**Atualize:** Se aparecer a opção "Atualizar", toque nela para instalar a versão mais recente.'
@@ -46,15 +46,15 @@ const HELP_DATA = [
     subtitle: 'Instabilidade, encerramento em segundo plano ou perda de progresso no celular',
     previewType: 'none',
     problemNotice: 'Recomendações de desempenho do aparelho para evitar que o celular encerre o aplicativo.',
-    causes: [
-      'Pouca memória: ao abrir vários aplicativos, o celular pode fechar os que estão em segundo plano.',
-      'Aplicativo parado por muito tempo: ao voltar para ele, pode ser necessário carregar a tela novamente.',
-      'Internet instável: pode fazer o aplicativo perder a conexão.',
-      'Aplicativo desatualizado: versões antigas podem apresentar falhas.'
-    ],
+    // causes: [
+    //   'Pouca memória: ao abrir vários aplicativos, o celular pode fechar os que estão em segundo plano.',
+    //   'Aplicativo parado por muito tempo: ao voltar para ele, pode ser necessário carregar a tela novamente.',
+    //   'Internet instável: pode fazer o aplicativo perder a conexão.',
+    //   'Aplicativo desatualizado: versões antigas podem apresentar falhas.'
+    // ],
     suggestions: [
       'Evite manter muitos aplicativos abertos ao mesmo tempo.',
-      'Manter o celular com espaço livre de memória e o aplicativo sempre atualizado na loja ([Play Store](https://play.google.com/store/apps/details?id=br.com.dynamicssales.dynamicssales&pcampaignid=web_share) ou [Apple App Store](https://apps.apple.com/br/app/hotsales/id1413947343)).',
+      'Manter o celular com espaço livre de memória e o aplicativo sempre atualizado na loja ([Play Store](https://play.google.com/store/apps/details?id=br.com.dynamicssales.dynamicssales&pcampaignid=web_share) ou [App Store](https://apps.apple.com/br/app/hotsales/id1413947343)).',
       'Evite deixar o HotSales aberto em segundo plano por muito tempo.',
       'Sempre que possível, salve o pedido antes de sair ou trocar de tela.'
     ],
@@ -70,11 +70,11 @@ const HELP_DATA = [
     // subtitle: 'Procedimento quando um cliente cadastrado ou alterado não é localizado no app',
     previewType: 'none',
     problemNotice: 'Instruções sobre sincronização entre a nuvem, SAP e o HotSales.',
-    causes: [
-      'Cliente com status "aguardando envio ERP", ainda não colocado na nova base.',
-      'Alteração recente realizada primeiramente no sistema de gestão SAP.',
-      'Cadastro ou alteração feita no momento de execução da carga de dados do HotSales.'
-    ],
+    // causes: [
+    //   'Cliente com status "aguardando envio ERP", ainda não colocado na nova base.',
+    //   'Alteração recente realizada primeiramente no sistema de gestão SAP.',
+    //   'Cadastro ou alteração feita no momento de execução da carga de dados do HotSales.'
+    // ],
     suggestions: [
       '**Cliente "aguardando envio ERP":** Após enviar o cliente para a nova base, basta atualizar o sistema para que ele apareça.',
       '**Alterações feitas no SAP:** Podem levar até 2 horas para refletir no HotSales.',
@@ -93,12 +93,12 @@ const HELP_DATA = [
     subtitle: 'Divergência ou ausência no histórico de compras do cliente',
     previewType: 'none',
     problemNotice: 'Orientações sobre o limite de tempo do histórico de compras e status de clientes novos.',
-    causes: [
-      'O período da última compra pode ter ultrapassado o tempo limite do sistema.',
-      // 'O histórico de compra fica disponível no aplicativo por um ano.',
-      // 'O histórico de compra fica disponível na web por dois anos.',
-      'Cliente aguardando envio ERP.'
-    ],
+    // causes: [
+    //   'O período da última compra pode ter ultrapassado o tempo limite do sistema.',
+    //   // 'O histórico de compra fica disponível no aplicativo por um ano.',
+    //   // 'O histórico de compra fica disponível na web por dois anos.',
+    //   'Cliente aguardando envio ERP.'
+    // ],
     suggestions: [
       '**Caso a última compra esteja dentro de dois anos da data atual:** Se estiver consultando o consumo pelo aplicativo, acesse o sistema pela web, lembrando que no aplicativo o consumo é limitado em 1 ano, na web 2 anos. [Site HotSales](https://webunifort.hotsales.com.br/#/login)',
       '**Cliente novo com status (aguardando envio ERP):** Não mostrará consumo, porque ainda não houve venda registrada.'
@@ -116,15 +116,15 @@ const HELP_DATA = [
     previewType: 'loading-preview',
     previewText: 'Validando produtos e atualizando preços..',
     problemNotice: 'Esse problema está geralmente relacionado à oscilação da conexão local de internet.',
-    causes: [
-      'Instabilidade no sinal do Wi-Fi ou oscilação da rede móvel (4G/5G).',
-      'Lentidão temporária no envio e recebimento de pacotes de dados.'
-    ],
+    // causes: [
+    //   'Instabilidade no sinal do Wi-Fi ou oscilação da rede móvel (4G/5G).',
+    //   'Lentidão temporária no envio e recebimento de pacotes de dados.'
+    // ],
     suggestions: [
       'Verifique a qualidade da sua **conexão local de internet**.',
       'Caso seja possível, **teste conectar em outra rede** (ex: trocar do Wi-Fi para dados móveis).',
       'Aguarde alguns segundos e torne a tentar o carregamento.',
-      'Em caso de urgência, acesse. [Site HotSales](https://webunifort.hotsales.com.br/#/login), **Atenção**: o sinal fraco também afeta o acesso pelo site. Em regiões com instabilidade, deixe o aplicativo no modo offline antes de sair.'
+      'Em caso de urgência, acesse. [Site HotSales](https://webunifort.hotsales.com.br/#/login),  **Atenção**: o sinal fraco também afeta o acesso pelo site. Em regiões com instabilidade, deixe o aplicativo no modo offline antes de sair.'
     ],
     showStoreBanner: false,
     tags: ['demora na atualização de dados', 'demora', 'carregando', 'validando produtos', 'atualizando preços', 'lento', 'conexão local', 'internet', 'wi-fi', 'validando', 'urgência', 'versão web', 'web']
@@ -138,10 +138,10 @@ const HELP_DATA = [
     // subtitle: 'Procedimento quando o e-mail recebe um PDF novo mas ao abrir exibe o arquivo anterior',
     previewType: 'none',
     problemNotice: 'Recomendações para resolver arquivos PDF abrindo cópias em cache.',
-    causes: [
-      'Visualizador abrindo a cópia em cache temporário do navegador ou do aplicativo de e-mail.',
-      'Arquivos com o mesmo nome sobrescrevendo a exibição no dispositivo.'
-    ],
+    // causes: [
+    //   'Visualizador abrindo a cópia em cache temporário do navegador ou do aplicativo de e-mail.',
+    //   'Arquivos com o mesmo nome sobrescrevendo a exibição no dispositivo.'
+    // ],
     suggestions: [
       '**Baixe o PDF para o dispositivo:** Evite apenas visualizar o arquivo pelo e-mail. Faça o download antes de abri-lo.',
       '**Renomeie o arquivo**: Se já existir um PDF com o mesmo nome, salve o novo arquivo com outro nome, por exemplo: documento_v2.pdf.',
@@ -161,11 +161,11 @@ const HELP_DATA = [
     alertTitle: 'Erro',
     alertMessage: 'Cliente XXXXXXX XXXXX XXXX já está cadastrado sob o CNPJ 99999999999 e IE 888888888. Caso não esteja identificando o cliente, entre em contato com o administrador para que o mesmo vincule o cliente ao seu usuário.',
     problemNotice: 'Pesquisa sendo realizada no local errado (provavelmente clicando em "Novo Cliente" e digitando o CNPJ de um cliente já existente).',
-    causes: [
-      'Tentativa de cadastrar um novo registro para um cliente que já existe no banco de dados do sistema.',
-      'O cliente já está cadastrado no sistema, e está usando o campo novo cliente para pesquisar.',
-      'Cliente já existe e pode estar em outra base de RCA.'
-    ],
+    // causes: [
+    //   'Tentativa de cadastrar um novo registro para um cliente que já existe no banco de dados do sistema.',
+    //   'O cliente já está cadastrado no sistema, e está usando o campo novo cliente para pesquisar.',
+    //   'Cliente já existe e pode estar em outra base de RCA.'
+    // ],
     suggestions: [
       '**Não clique em Novo Cliente para pesquisar.**',
       'Acesse a tela de Clientes, vá até a **barra de pesquisa** e digite o **Nome**, **CNPJ/CPF** ou **Código do cliente**. [Veja Como pesquisar um cliente](https://www.youtube-nocookie.com/embed/b6-J0XeJILw?autoplay=1&rel=0) ',
@@ -186,14 +186,14 @@ const HELP_DATA = [
     alertTitle: 'Erro',
     alertMessage: 'Você não tem permissão para essa atividade.',
     problemNotice: 'Pode ser provocado por letras maiúsculas no e-mail ou endereço da web errado.',
-    causes: [
-      'E-mail digitado com letras maiúsculas no momento do login.',
-      'Endereço da web incorreto.'
-    ],
+    // causes: [
+    //   'E-mail digitado com letras maiúsculas no momento do login.',
+    //   'Endereço da web incorreto.'
+    // ],
     suggestions: [
       'Certifique-se de que o e-mail foi digitado totalmente em **letras minúsculas**.',
       'Verifique o endereço do site: [Site HotSales](https://webunifort.hotsales.com.br/#/login)',
-      'Se o erro persistir, Entre em contato com o atendimento/comercial, para verificação do cadastro.'
+      'Se o erro persistir, entre em contato com o atendimento/comercial, para verificação do cadastro.'
     ],
     showStoreBanner: false,
     tags: ['erro "você não tem permissão"', 'erro de permissão', 'permissão', 'atividade', 'não tem permissão', 'bloqueado', 'maiúsculas', 'webunifort', 'cadastro', 'sem permissão']
@@ -209,10 +209,10 @@ const HELP_DATA = [
     alertTitle: 'Erro',
     alertMessage: 'Erro ao fazer o download do banco de dados. {"code":3, "source":"https://storage.googleapis.com/...", "exception":"write failed: ENOSPC (No space left on device)"}',
     problemNotice: 'Verificar a internet e conexão no local de atuação. Pode ser provocado por oscilação de rede.',
-    causes: [
-      'Instabilidade ou oscilação de internet no local de atuação durante o download do banco de dados.',
-      'Acúmulo de cache e dados temporários nas configurações do celular.'
-    ],
+    // causes: [
+    //   'Instabilidade ou oscilação de internet no local de atuação durante o download do banco de dados.',
+    //   'Acúmulo de cache e dados temporários nas configurações do celular.'
+    // ],
     suggestions: [
       '**Fechar o aplicativo e abrir novamente.**',
       '**Verificar versão do aplicativo**, se necessário atualizar na loja de apps [Play Store](https://play.google.com/store/apps/details?id=br.com.dynamicssales.dynamicssales&pcampaignid=web_share) ou [App Store](https://apps.apple.com/br/app/hotsales/id1413947343).',
@@ -232,13 +232,13 @@ const HELP_DATA = [
     previewType: 'login-alert-preview',
     alertMessage: 'Usuário ou senha inválidos',
     problemNotice: 'Falha na verificação da senha/e-mail ou link web incorreto.',
-    causes: [
-      'E-mail ou senha digitados incorretamente (atenção a letras maiúsculas/minúsculas).',
-      'Endereço da web digitado incorretamente no navegador.'
-    ],
+    // causes: [
+    //   'E-mail ou senha digitados incorretamente (atenção a letras maiúsculas/minúsculas).',
+    //   'Endereço da web digitado incorretamente no navegador.'
+    // ],
     suggestions: [
       'Confirme se o **e-mail e a senha** foram digitados corretamente.',
-      'Caso tenha esquecido a senha, clique em **"Esqueci minha senha"** no login para receber o e-mail de recuperação no seu e-mail.',
+      'Caso tenha esquecido a senha, clique em **"Esqueci minha senha"** para receber o e-mail de recuperação no seu e-mail.',
       'Endereço correto do site : [Site HotSales](https://webunifort.hotsales.com.br/#/login)',
       'Se a mensagem persistir, entre em contato com o atendimento/comercial, para verificar seu cadastro.'      
     ],
@@ -256,17 +256,17 @@ const HELP_DATA = [
     alertTitle: 'Erro',
     alertMessage: 'Erro ao sincronizar, tente fazer o login novamente, e se persistir o erro entre em contato com dev_ops@hotsales.com.br.',
     problemNotice: 'Conexão no local de atuação.',
-    causes: [
-      'Oscilação ou instabilidade na conexão de internet no local de atuação.',
-      'Sessão de login expirada durante a tentativa de sincronizar.',
-      'Acúmulo de arquivos temporários de cache no dispositivo.'
-    ],
+    // causes: [
+    //   'Oscilação ou instabilidade na conexão de internet no local de atuação.',
+    //   'Sessão de login expirada durante a tentativa de sincronizar.',
+    //   'Acúmulo de arquivos temporários de cache no dispositivo.'
+    // ],
     suggestions: [
       '**Fechar o aplicativo e abrir novamente.**',
       '**Verificar versão do aplicativo**, se necessário atualizar na loja de apps [Play Store](https://play.google.com/store/apps/details?id=br.com.dynamicssales.dynamicssales&pcampaignid=web_share) ou [App Store](https://apps.apple.com/br/app/hotsales/id1413947343).',
       '**Desinstala e instala o aplicativo novamente.Esse procedimento ajuda a limpar os arquivos temporários e corrigir possíveis falhas no funcionamento do aplicativo.',
       '**Limpeza de cache e dados**, nas configurações do aparelho ([Como fazer a limpeza de cache](#cache-cleanup-guide)).',
-      'Em caso de urgência, acesse. [Site HotSales](https://webunifort.hotsales.com.br/#/login), **Atenção**: o sinal fraco também afeta o acesso pelo site. Em regiões com instabilidade, deixe o aplicativo no modo offline antes de sair.'
+      'Em caso de urgência, acesse. [Site HotSales](https://webunifort.hotsales.com.br/#/login),  **Atenção**: o sinal fraco também afeta o acesso pelo site. Em regiões com instabilidade, deixe o aplicativo no modo offline antes de sair.'
     ],
     showStoreBanner: true,
     tags: ['erro ao sincronizar', 'sincronizar', 'login novamente', 'sincronização', 'limpeza de cache', 'conexão', 'tentar login']
@@ -280,13 +280,13 @@ const HELP_DATA = [
     // subtitle: 'Procedimento para forçar a atualização completa dos dados do aplicativo',
     previewType: 'none',
     problemNotice: 'Recomendado quando os dados do aplicativo precisam ser atualizados manualmente com o servidor.',
-    causes: [
-      'Divergência entre as informações exibidas no app e no sistema web.'
-    ],
+    // causes: [
+    //   'Divergência entre as informações exibidas no app e no sistema web.'
+    // ],
     suggestions: [
       'No aplicativo, acesse: **Configurações** > **Sincronização** > **Forçar re-sincronização**.',
-      'Aguarde a conclusão da re-sincronização (este procedimento pode demorar um pouco).',
-      'Em caso de urgência, acesse. [Site HotSales](https://webunifort.hotsales.com.br/#/login), **Atenção**: o sinal fraco também afeta o acesso pelo site. Em regiões com instabilidade, deixe o aplicativo no modo offline antes de sair.'
+      'Aguarde a conclusão da re-sincronização (este procedimento pode levar de 20 a 30 minutos para ser concluído).',
+      'Em caso de urgência, acesse. [Site HotSales](https://webunifort.hotsales.com.br/#/login),  **Atenção**: o sinal fraco também afeta o acesso pelo site. Em regiões com instabilidade, deixe o aplicativo no modo offline antes de sair.'
     ],
     showStoreBanner: false,
     tags: ['fazer uma re-sincronização', 're-sincronização', 'resincronizacao', 'sincronização', 'forçar', 'configurações', 'sincronizar', 'dados', 'urgência', 'web']
@@ -302,12 +302,12 @@ const HELP_DATA = [
     alertTitle: 'Erro',
     alertMessage: 'Transportador não encontrado',
     problemNotice: 'Geralmente provocado por centro de faturamento divergente ou não tem cadastrado o frete para a região.',
-    causes: [
-      'Centro de faturamento selecionado de forma incorreta no pedido.',
-      'Ausência de condição de frete cadastrada no sistema para a região do cliente.'
-    ],
+    // causes: [
+    //   'Centro de faturamento selecionado de forma incorreta no pedido.',
+    //   'Ausência de condição de frete cadastrada no sistema para a região do cliente.'
+    // ],
     suggestions: [
-      '**Verificar a escolha do centro de faturamento**, no momento da inclusão do pedido.',
+      '**Verificar a escolha do centro de faturamento**, no momento da criação do pedido.',
       '**Informe o cliente** para o atendimento verificar com o setor de transportes, se existe condição de frete para a região do cliente.'
     ],
     showStoreBanner: false,
@@ -322,10 +322,10 @@ const HELP_DATA = [
     subtitle: 'Como limpar os dados temporários do aplicativo HotSales no Android',
     previewType: 'none',
     problemNotice: 'Procedimento recomendado para corrigir falhas de download do banco de dados ou travamentos frequentes.',
-    causes: [
-      'Dados temporários corrompidos armazenados no smartphone.',
-      'Falta de memória ou espaço interno no celular.'
-    ],
+    // causes: [
+    //   'Dados temporários corrompidos armazenados no smartphone.',
+    //   'Falta de memória ou espaço interno no celular.'
+    // ],
     suggestions: [
       'No seu celular Android, acesse as **Configurações** gerais.',
       'Vá na opção **Aplicativos** (ou *Gerenciador de Aplicações*).',
@@ -347,11 +347,11 @@ const HELP_DATA = [
     subtitle: 'Classificação',
     previewType: 'none',
     problemNotice: 'Geralmente causado por produto com troca de classificação.',
-    causes: [
-      'Aplicativo desatualizado.',
-      'Classificação do produto alterada',
-      'Filtro ativo'
-    ],
+    // causes: [
+    //   'Aplicativo desatualizado.',
+    //   'Classificação do produto alterada',
+    //   'Filtro ativo'
+    // ],
     suggestions: [
       'Verifique se existe algum **filtro ou busca** ativo na parte superior e limpe a pesquisa.',
       'Solicite ao atendente, que verifique com o setor de Compras, sobre a classificação do produto.',
@@ -369,11 +369,11 @@ const HELP_DATA = [
     subtitle: 'Dificuldade de acesso à plataforma web webunifort.hotsales.com.br',
     previewType: 'none',
     problemNotice: 'Orientações para validar a URL oficial de login e conexões de rede.',
-    causes: [
-      'Endereço web digitado incorreto.',
-      'Cache do navegador.',
-      'Sinal de internet.'
-    ],
+    // causes: [
+    //   'Endereço web digitado incorreto.',
+    //   'Cache do navegador.',
+    //   'Sinal de internet.'
+    // ],
     suggestions: [
       'Certifique-se de usar a URL oficial, correta: [Site HotSales](https://webunifort.hotsales.com.br/#/login)',
       'Teste abrir o link usando a rede 4G/5G do seu celular.',
@@ -393,10 +393,10 @@ const HELP_DATA = [
     alertTitle: 'Erro',
     alertMessage: 'Você foi desconectado. É necessário logar novamente. Para evitar que ocorra novamente, faça login diariamente',
     problemNotice: 'Procedimento a ser realizado: basta fechar a tela de erro e acessar novamente o sistema.',
-    causes: [
-      'Sessão expirada por inatividade ou período de conexão excedido.',
-      'Falta de login diário para renovar a autenticação no aplicativo.'
-    ],
+    // causes: [
+    //   'Sessão expirada por inatividade ou período de conexão excedido.',
+    //   'Falta de login diário para renovar a autenticação no aplicativo.'
+    // ],
     suggestions: [
       'Toque no botão **Fechar** na tela de erro.',
       '**Acesse novamente o sistema:** digite seu usuário e senha para realizar um novo login.',
@@ -414,12 +414,12 @@ const HELP_DATA = [
     subtitle: 'Os arquivos de NFe e Boleto ficam disponíveis para download somente a partir do dia seguinte à emissão.',
     previewType: 'nfe-boleto-preview',
     problemNotice: 'Dica de utilização do sistema das funcionalidades de emissão de DANFE e boleto.',
-    causes: [],
-    suggestions: [
-      '**📄 Para baixar a Nota Fiscal:** Acesse **Pesquisar Pedido**> No filtro defina > Notas Emitidas > Localize o pedido desejado, e clique no ícone de emitir DANFE.',
-      '**🧾 Para baixar o Boleto :** Acesse a opção na barra lateral > ***Títulos dos Clientes*** > Utilize os filtros para localizar os títulos desejados. **Use o filtro para consultar e baixar boletos vencidos ou a vencer**',
-      '**Importante:** Oriente o cliente a realizar o cadastro no site da empresa para ter acesso aos documentos disponíveis.'  
-    ],          
+    // causes: [],
+    // suggestions: [
+    //   '**📄 Para baixar a Nota Fiscal:** Acesse **Pesquisar Pedido**> No filtro defina > Notas Emitidas > Localize o pedido desejado, e clique no ícone de emitir DANFE.',
+    //   '**🧾 Para baixar o Boleto :** Acesse a opção na barra lateral > ***Títulos dos Clientes*** > Utilize os filtros para localizar os títulos desejados. **Use o filtro para consultar e baixar boletos vencidos ou a vencer**',
+    //   '**Importante:** Oriente o cliente a realizar o cadastro no site da empresa para ter acesso aos documentos disponíveis.'  
+    // ],          
     showStoreBanner: false,
     tags: ['como baixar nota fiscal e boletos', 'dica', 'nota fiscal', 'boletos', 'boleto', 'nfe', 'danfe', 'xml', 'baixar nota fiscal', 'baixar boleto', 'pesquisar pedido', 'notas emitidas', 'títulos dos clientes', 'titulos dos clientes', 'vencidos', 'a vencer', 'download', 'financeiro']
   },
@@ -432,10 +432,10 @@ const HELP_DATA = [
     //  subtitle: 'Orçamento não localizado',
      previewType: 'none',
      problemNotice: 'Problema na busca de um orçamento.',
-     causes: [
-       'Periodo limite expirado, 30 dias.',
-        'Erro na digitação dos dados do cliente, no campo de pesquisa.'
-     ],
+    //  causes: [
+    //    'Periodo limite expirado, 30 dias.',
+    //     'Erro na digitação dos dados do cliente, no campo de pesquisa.'
+    //  ],
      suggestions: [
        '**Importante**: O orçamento permanece disponível na base por 30 dias. Após esse período, ele é excluído automaticamente pelo sistema.*** Caso ainda seja necessário, será preciso criar um novo***.',
        '**Atenção**, verifique se não clicou em ***Gerar Pedido***.',
@@ -455,17 +455,17 @@ const HELP_DATA = [
     alertTitle: 'Erro',
     alertMessage: 'Ocorreu um erro na operação. Entre em contato com o Administrador.',
     problemNotice: 'Instabilidade de conexão, cache acumulado ou necessidade de sincronização durante a operação.',
-    causes: [
-      'Oscilação momentânea ou queda na conexão com a internet (Wi-Fi ou dados móveis).',
-      'Acúmulo de arquivos temporários e cache no aplicativo.',
-      'Versão do aplicativo desatualizada no dispositivo.'
-    ],
+    // causes: [
+    //   'Oscilação momentânea ou queda na conexão com a internet (Wi-Fi ou dados móveis).',
+    //   'Acúmulo de arquivos temporários e cache no aplicativo.',
+    //   'Versão do aplicativo desatualizada no dispositivo.'
+    // ],
     suggestions: [
       '**Verificar a conexão com a internet:** certifique-se de que a rede Wi-Fi ou dados móveis (4G/5G) esteja ativa e estável.',
       '**Fechar o aplicativo e abrir novamente.**',
       '**Necessidade de atualizar:** acesse a loja e verifique se há atualizações disponíveis para o aplicativo ([Play Store](https://play.google.com/store/apps/details?id=br.com.dynamicssales.dynamicssales&pcampaignid=web_share) ou [App Store](https://apps.apple.com/br/app/hotsales/id1413947343)).',
       '**Limpar cache e dados:** realize o procedimento de limpeza nas configurações do aparelho ([Como fazer a limpeza de cache](#cache-cleanup-guide)).',
-      'Em caso de urgência, acesse. [Site HotSales](https://webunifort.hotsales.com.br/#/login), **Anteção**: o sinal fraco também afeta o acesso pelo site. Em regiões com instabilidade, deixe o aplicativo no modo offline antes de sair.'
+      'Em caso de urgência, acesse. [Site HotSales](https://webunifort.hotsales.com.br/#/login),  **Atenção**: o sinal fraco também afeta o acesso pelo site. Em regiões com instabilidade, deixe o aplicativo no modo offline antes de sair.'
     ],
     showStoreBanner: true,
     tags: ['ocorreu um erro na operação', 'ocorreu um erro', 'erro na operacao', 'entre em contato com o administrador', 'administrador', 'conexão', 'internet', 'atualizar', 'play store', 'app store', 'limpar cache', 'urgência', 'web', 'erro']
@@ -479,9 +479,9 @@ const HELP_DATA = [
     // subtitle: 'Situação do pedido com status "Erro ERP" ou "Aguardando envio ERP"',
     previewType: 'order-status-preview',
     problemNotice: 'Pedido retido para análise .',
-    causes: [
-      'Cliente pode estar com alguma situação irregular que precisa ser analisada pelo setor responsável.'
-    ],
+    // causes: [
+    //   'Cliente pode estar com alguma situação irregular que precisa ser analisada pelo setor responsável.'
+    // ],
     suggestions: [
       '**Aguardar a analise** realizada pelo setor responsavel.',
       '**Entrar em contato com o atendimento** para saber mais sobre a situação do pedido.'
@@ -497,16 +497,16 @@ const HELP_DATA = [
     subtitle: 'Verifique se o aparelho está no modo avião ou com dados móveis / Wi-Fi instáveis',
     previewType: 'airplane-signal-preview',
     problemNotice: 'Quando o aparelho está no Modo Avião ou com sinal de internet fraco/instável, o aplicativo perde a comunicação com o servidor e as funcionalidades deixam de responder.',
-    causes: [
-      'Aparelho configurado no Modo Avião (ícone de avião ✈️ ativo na barra superior do celular).',
-      'Dados móveis (3G/4G/H+) com sinal fraco ou sem pacote de dados disponível.',
-      'Wi-Fi conectado sem acesso à internet ou com oscilação na rede.'
-    ],
+    // causes: [
+    //   'Aparelho configurado no Modo Avião (ícone de avião ✈️ ativo na barra superior do celular).',
+    //   'Dados móveis (3G/4G/H+) com sinal fraco ou sem pacote de dados disponível.',
+    //   'Wi-Fi conectado sem acesso à internet ou com oscilação na rede.'
+    // ],
     suggestions: [
       '**Desative o Modo Avião:** Acesse a barra de notificações do celular ou as configurações e desligue o Modo Avião (✈️) para restabelecer a rede.',
       '**Verifique a internet:** Certifique-se de que os Dados Móveis (4G/5G) ou Wi-Fi estão ativos com sinal estável.',
       '**Aguarde a reconexão:** Após sair do Modo Avião, aguarde alguns segundos até que o sinal de rede se estabilize e acesse novamente o sistema.',
-      'Em caso de urgência, acesse. [Site HotSales](https://webunifort.hotsales.com.br/#/login), **Anteção**: o sinal fraco também afeta o acesso pelo site. Em regiões com instabilidade, deixe o aplicativo no modo offline antes de sair.'
+      'Em caso de urgência, acesse. [Site HotSales](https://webunifort.hotsales.com.br/#/login),  **Atenção**: o sinal fraco também afeta o acesso pelo site. Em regiões com instabilidade, deixe o aplicativo no modo offline antes de sair.'
     ],
     showStoreBanner: false,
     tags: ['aplicativo nao esta funcionando', 'modo avião', 'modo aviao', 'dados moveis com internet fraca', 'internet fraca', 'sem internet', 'sinal fraco', 'conexão', 'dados móveis', 'wi-fi', '3g', '4g', 'h+', 'avião', 'desconectar', 'não funciona', 'offline']
@@ -522,12 +522,12 @@ const HELP_DATA = [
     alertTitle: 'Informações',
     alertMessage: 'Nenhuma Empresa vinculada ao seu usuário.',
     problemNotice: 'O link que está tentando acessar não é o mesmo utilizado para a sua base ou empresa.',
-    causes: [
-      'Tentativa de acesso por um link genérico, desatualizado ou de outro ambiente/empresa.',
-      'O endereço web digitado no navegador não corresponde à base oficial do HotSales.'
-    ],
+    // causes: [
+    //   'Tentativa de acesso por um link genérico, desatualizado ou de outro ambiente/empresa.',
+    //   'O endereço web digitado no navegador não corresponde à base oficial do HotSales.'
+    // ],
     suggestions: [
-      '**Acesse pelo link correto:** O link correto para acesso ao sistema é: [Site HotSales UniFort](https://webunifort.hotsales.com.br/#/login)',
+      '**Acesse pelo link correto:** [Site HotSales](https://webunifort.hotsales.com.br/#/login)',
       '**Salve nos favoritos:** Certifique-se de salvar o link correto nos favoritos do seu navegador para evitar acessar links antigos.',
     ],
     showStoreBanner: false,
@@ -543,7 +543,7 @@ const VIDEOS_DATA = [
     categoryLabel: 'HotSales',
     title: 'Uso do HotSales',
     description: 'Instruções gerais sobre o uso e funcionalidades do aplicativo HotSales.',
-    youtubeVideoUrl: 'https://www.youtube.com/watch?v=Ki_7Dl3bs1k',
+    youtubeVideoUrl: 'https://youtu.be/Ki_7Dl3bs1k',
     youtubeVideoEmbed: 'https://www.youtube-nocookie.com/embed/Ki_7Dl3bs1k?autoplay=1&rel=0',
     thumbnail: 'https://img.youtube.com/vi/Ki_7Dl3bs1k/mqdefault.jpg',
     hasEad: true, // Mude para false para desativar a avaliação EAD deste vídeo
@@ -657,83 +657,73 @@ const VIDEOS_DATA = [
 ];
 
 // ==========================================================================
-// 1.2 BASE DE DADOS DE DOCUMENTAÇÕES EM PDF (SERÃO DEFINIDOS PELO USUÁRIO)
+// 1.2 BASE DE DADOS DE CATÁLOGOS E CADERNOS EM PDF (AUTO ELÉTRICA, PESADA, QUÍMICO, FIXAÇÃO)
 // ==========================================================================
 const DOCS_DATA = [
+  // {
+  //   id: 'cat-auto-eletrica',
+  //   title: 'Catálogo Linha Auto Elétrica',
+  //   category: 'auto-eletrica',
+  //   categoryLabel: 'Auto Elétrica',
+  //   description: 'Linha completa: lâmpadas halógenas e LED, relés automotivos, fusíveis, sensores e chicotes elétricos.',
+  //   pdfUrl: 'https://docs.google.com/presentation/d/16GcCRQG5eJyBb6sAlI-6NpQdlfjgda20/preview', // Substitua pelo link oficial do catálogo de Auto Elétrica
+  //   fileSize: '3.4 MB',
+  //   pages: 'Catálogo Oficial'
+  // },
   {
-    // id: 'doc-manual-hotsales',
-    id: 'doc-linha_pesada',
-    title: 'Manual Linha Pesada',
-    category: 'Unifort',
-    categoryLabel: 'Unifort',
-    description: 'Treinamento técnico comercial',
-    pdfUrl: 'https://docs.google.com/presentation/d/16GcCRQG5eJyBb6sAlI-6NpQdlfjgda20/preview', // Substitua pelo link do seu arquivo PDF
-    // fileSize: '2.4 MB',
+    id: 'cat-linha_pesada',
+    title: 'Manual de Treinamento Linha Pesada',
+    category: 'pesada',
+    categoryLabel: 'Pesada',
+    description: 'Treinamento técnico e comercial Linha Pesada: caminhões, carretas, ônibus e utilitários.',
+    pdfUrl: 'https://docs.google.com/presentation/d/16GcCRQG5eJyBb6sAlI-6NpQdlfjgda20/preview',
+    fileSize: '2.4 MB',
     pages: '15 págs'
   },
+  // {
+  //   id: 'cat-linha_quimico',
+  //   title: 'Catálogo Linha Química',
+  //   category: 'quimico',
+  //   categoryLabel: 'Químico',
+  //   description: 'Silicones neutros e acéticos, desengripantes, travas químicas, aditivos, selantes e produtos de manutenção.',
+  //   pdfUrl: 'https://drive.google.com/file/d/11Unhu7lW86WQ7rA7CMXUszNNhD_wSf2O/preview', // Substitua pelo link oficial do catálogo de Químicos
+  //   fileSize: '2.8 MB',
+  //   pages: 'Catálogo Oficial'
+  // },
   {
-    id: 'doc-Material_Paquimetro',
-    title: 'Guia prático do Paquímetro',
-    category: 'Unifort',
-    categoryLabel: 'Unifort',
-    description: 'Domínio da fixação: Guia pratico do Paquímetro.',
+    id: 'cat-Material_Paquimetro',
+    title: 'Guia do Paquímetro',
+    category: 'fixacao',
+    categoryLabel: 'Fixação',
+    description: 'Domínio da fixação: Parafusos sextavados, porcas, arruelas, barras e guia prático do paquímetro.',
     pdfUrl: 'https://drive.google.com/file/d/11Unhu7lW86WQ7rA7CMXUszNNhD_wSf2O/preview',
-    // fileSize: '1.2 MB',
+    fileSize: '1.2 MB',
     pages: '15 págs'
   }
-  // {
-  //   id: 'doc-diretrizes-marketing',
-  //   title: 'Diretrizes de Marketing UniFort',
-  //   category: 'marketing',
-  //   categoryLabel: 'Marketing',
-  //   description: 'Guia institucional com orientações de marca, promoções e relacionamento comercial.',
-  //   pdfUrl: 'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf',
-  //   fileSize: '3.0 MB',
-  //   pages: '18 págs'
-  // },
-  // {
-  //   id: 'doc-procedimentos-logistica',
-  //   title: 'Procedimentos de Logística e Fretes',
-  //   category: 'logistica',
-  //   categoryLabel: 'Logística',
-  //   description: 'Normas de expedição, consulta de transportadoras e acompanhamento de entregas.',
-  //   pdfUrl: 'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf',
-  //   fileSize: '1.9 MB',
-  //   pages: '14 págs'
-  // },
-  // {
-  //   id: 'doc-politica-credito',
-  //   title: 'Manual de Políticas de Crédito',
-  //   category: 'credito',
-  //   categoryLabel: 'Crédito',
-  //   description: 'Critérios de aprovação de crédito, prazos de pagamento e liberação de pedidos.',
-  //   pdfUrl: 'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf',
-  //   fileSize: '1.5 MB',
-  //   pages: '12 págs'
-  // },
-  // {
-  //   id: 'doc-manual-institucional',
-  //   title: 'Manual Institucional & Cultura UniFort',
-  //   category: 'institucional',
-  //   categoryLabel: 'Institucional',
-  //   description: 'Valores corporativos, código de conduta e diretrizes da Universidade Unifort.',
-  //   pdfUrl: 'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf',
-  //   fileSize: '2.8 MB',
-  //   pages: '22 págs'
-  // }
 ];
 
 // VARIÁVEIS DE CONTROLE DE FLUXO DA NAVEGAÇÃO E FILTROS
 let openedFromMenu = false; // Indica se o modal de solução foi aberto a partir da lista do menu
 let openedFromEadList = false; // Indica se a avaliação EAD foi aberta a partir da lista direta de EADs
 let currentCategoryFilter = 'todos'; // Categoria ativa ('todos', 'dica', 'conexao', 'login', 'checklist')
-let currentSortOrder = 'alpha'; // 'alpha' (A-Z) ou 'type' (organizado por tipo de cartão)
+let currentSortOrder = 'type'; // Padrão: 'type' (organizado por categoria) ou 'alpha' (A-Z)
 let currentVideoCategory = 'all'; // Categoria ativa de vídeos ('all', 'ead', 'hotsales', 'credito', 'logistica', etc.)
 let isOnlyEadFilterActive = false; // Filtro rápido para exibir somente vídeos com avaliação EAD
 let activeEadSubjectId = null; // ID do assunto EAD atualmente em exibição no formulário
+let currentGlobalSearchType = 'all'; // Categoria ativa na Busca Geral Coringa ('all', 'ajuda', 'video', 'doc', 'ead', 'extra')
 
 // 2. REFERÊNCIAS DOS ELEMENTOS DOM
 const openVideoCategoriesModalBtn = document.getElementById('openVideoCategoriesModalBtn');
+
+// Referências da Busca Geral Coringa (Global Search Unificada)
+const globalSearchModal = document.getElementById('globalSearchModal');
+const globalSearchCloseBtn = document.getElementById('globalSearchCloseBtn');
+const globalSearchInput = document.getElementById('globalSearchInput');
+const globalClearSearchBtn = document.getElementById('globalClearSearchBtn');
+const globalSearchResultsList = document.getElementById('globalSearchResultsList');
+const globalSearchStatusBar = document.getElementById('globalSearchStatusBar');
+const globalSearchSummaryText = document.getElementById('globalSearchSummaryText');
+const globalFilterPills = document.getElementById('globalFilterPills');
 
 // Referências do Hub de Seleção de Treinamentos (3 Opções)
 const trainingHubModal = document.getElementById('trainingHubModal');
@@ -746,6 +736,7 @@ const hubOptionEad = document.getElementById('hubOptionEad');
 const trainingDocsModal = document.getElementById('trainingDocsModal');
 const trainingDocsCloseBtn = document.getElementById('trainingDocsCloseBtn');
 const backToHubFromDocsBtn = document.getElementById('backToHubFromDocsBtn');
+const docsViewAllBtn = document.getElementById('docsViewAllBtn');
 const docsSearchInput = document.getElementById('docsSearchInput');
 const docsClearSearchBtn = document.getElementById('docsClearSearchBtn');
 const docsCardsList = document.getElementById('docsCardsList');
@@ -832,6 +823,29 @@ window.toggleCausesSection = function(e) {
   }
 };
 
+let fullscreenYtPlayer = null;
+let fullscreenYtPoll = null;
+
+function handleVideoCompletion(subjectId) {
+  const targetId = subjectId || activeEadSubjectId || currentPlayingVideoId || 'video-uso-do-hotsales';
+  markEadVideoAsCompleted(targetId);
+  showToast('🎉 Parabéns! Você concluiu a videoaula. A avaliação oficial está liberada!');
+
+  // Atualiza botão no player de tela cheia se estiver aberto
+  const playerJumpEadBtn = document.getElementById('playerJumpEadBtn');
+  if (playerJumpEadBtn) {
+    playerJumpEadBtn.innerHTML = '📝 Fazer EAD (Liberado ✓)';
+    playerJumpEadBtn.style.background = '#059669';
+    playerJumpEadBtn.style.borderColor = '#10b981';
+  }
+
+  // Se o modal EAD estiver aberto e bloqueado, desbloqueia na hora
+  const lockedState = document.getElementById('eadLockedState');
+  if (lockedState && lockedState.style.display !== 'none') {
+    showEadUnlockedState(targetId);
+  }
+}
+
 // Funções globais para o Modal de Vídeo Tutorial em Tela Cheia (YouTube / Google Drive)
 window.openVideoModal = function(embedUrl, directUrl, title) {
   const videoModal = document.getElementById('videoFullscreenModal');
@@ -840,21 +854,92 @@ window.openVideoModal = function(embedUrl, directUrl, title) {
   const titleEl = document.getElementById('videoFullscreenTitle');
   if (!videoModal || !iframe) return;
 
-  const finalEmbed = embedUrl || 'https://www.youtube-nocookie.com/embed/HvAo73OVPlY?autoplay=1&rel=0';
+  const matchingVideo = VIDEOS_DATA.find(v => 
+    (v.youtubeVideoEmbed && embedUrl && v.youtubeVideoEmbed.split('?')[0] === embedUrl.split('?')[0]) || 
+    (v.youtubeVideoUrl && directUrl && v.youtubeVideoUrl.split('?')[0] === directUrl.split('?')[0]) ||
+    (v.youtubeVideoEmbed && embedUrl && embedUrl.includes('/file/d/') && v.youtubeVideoEmbed.includes(embedUrl.split('/file/d/')[1]?.split('/')[0])) ||
+    (v.title && title && v.title.toLowerCase() === title.toLowerCase())
+  );
+  currentPlayingVideoId = matchingVideo ? matchingVideo.id : null;
+
+  if (fullscreenYtPoll) {
+    clearInterval(fullscreenYtPoll);
+    fullscreenYtPoll = null;
+  }
+
+  let finalEmbed = embedUrl || (matchingVideo ? matchingVideo.youtubeVideoEmbed : '') || 'https://www.youtube-nocookie.com/embed/HvAo73OVPlY?autoplay=1&rel=0';
+  const isDrive = (finalEmbed && finalEmbed.includes('drive.google.com')) || 
+                  (directUrl && directUrl.includes('drive.google.com')) ||
+                  (matchingVideo && (
+                    (matchingVideo.youtubeVideoUrl && matchingVideo.youtubeVideoUrl.includes('drive.google.com')) ||
+                    (matchingVideo.youtubeVideoEmbed && matchingVideo.youtubeVideoEmbed.includes('drive.google.com'))
+                  ));
+
+  const playerJumpEadBtn = document.getElementById('playerJumpEadBtn');
+
+  if (isDrive) {
+    finalEmbed = finalEmbed.replace(/\/view(\?.*)?$/, '/preview');
+    if (!finalEmbed.includes('/preview') && finalEmbed.includes('/file/d/')) {
+      finalEmbed = finalEmbed.split('?')[0] + '/preview';
+    }
+  } else if (finalEmbed.includes('youtube') && !finalEmbed.includes('enablejsapi=1')) {
+    finalEmbed += (finalEmbed.includes('?') ? '&' : '?') + 'enablejsapi=1';
+  }
   iframe.src = finalEmbed;
 
-  const finalDirect = directUrl || 'https://youtu.be/HvAo73OVPlY';
+  // Inicializa monitoramento YouTube no player de tela cheia
+  if (!isDrive) {
+    const ytIdMatch = (directUrl || finalEmbed || '').match(/(?:youtu\.be\/|youtube\.com\/(?:embed\/|v\/|watch\?v=|watch\?.+&v=))([\w-]{11})/);
+    const ytId = ytIdMatch ? ytIdMatch[1] : 'Ki_7Dl3bs1k';
+
+    if (window.YT && window.YT.Player) {
+      try {
+        if (fullscreenYtPlayer && typeof fullscreenYtPlayer.loadVideoById === 'function') {
+          fullscreenYtPlayer.loadVideoById(ytId);
+        } else {
+          fullscreenYtPlayer = new YT.Player('fullscreenVideoIframe', {
+            events: {
+              'onStateChange': function(event) {
+                if (event.data === (window.YT?.PlayerState?.ENDED ?? 0)) {
+                  handleVideoCompletion(currentPlayingVideoId);
+                }
+              }
+            }
+          });
+        }
+      } catch (e) {}
+    }
+
+    // Polling ativo no player de tela cheia para detectar o fim
+    fullscreenYtPoll = setInterval(() => {
+      try {
+        if (fullscreenYtPlayer && typeof fullscreenYtPlayer.getCurrentTime === 'function' && typeof fullscreenYtPlayer.getDuration === 'function') {
+          const cur = fullscreenYtPlayer.getCurrentTime();
+          const dur = fullscreenYtPlayer.getDuration();
+          if (dur > 0 && cur >= (dur - 2)) {
+            handleVideoCompletion(currentPlayingVideoId);
+            clearInterval(fullscreenYtPoll);
+          }
+        }
+      } catch (e) {}
+    }, 1000);
+  }
+
+  let finalDirect = directUrl || (matchingVideo ? matchingVideo.youtubeVideoUrl : '') || 'https://youtu.be/HvAo73OVPlY';
+  if (isDrive && finalDirect.includes('/preview')) {
+    finalDirect = finalDirect.replace('/preview', '/view?usp=sharing');
+  }
+
   if (externalLink) {
     externalLink.href = finalDirect;
-    const isDrive = finalDirect.includes('drive.google.com');
     if (isDrive) {
       externalLink.innerHTML = `
         <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style="margin-right: 5px; vertical-align: middle;">
           <path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/>
         </svg>
-        <span>Abrir Vídeo Completo ↗</span>
+        <span>Abrir no Google Drive ↗</span>
       `;
-      externalLink.title = 'Abrir o vídeo diretamente no navegador';
+      externalLink.title = 'Abrir o vídeo diretamente no Google Drive';
     } else {
       externalLink.innerHTML = `
         <svg class="youtube-btn-icon" viewBox="0 0 24 24" width="18" height="18" style="margin-right: 5px; vertical-align: middle;">
@@ -868,20 +953,25 @@ window.openVideoModal = function(embedUrl, directUrl, title) {
   }
 
   if (titleEl) {
-    titleEl.textContent = title || 'Vídeo Tutorial';
+    titleEl.textContent = title || (matchingVideo ? matchingVideo.title : 'Vídeo Tutorial');
   }
 
-  // Oculta ou exibe o botão de EAD no topo do player caso o vídeo tenha EAD desativado
-  const playerJumpEadBtn = document.getElementById('playerJumpEadBtn');
+  // Oculta ou exibe o botão de EAD no topo do player
   if (playerJumpEadBtn) {
-    const matchingVideo = VIDEOS_DATA.find(v => 
-      (v.youtubeVideoEmbed && embedUrl && v.youtubeVideoEmbed.split('?')[0] === embedUrl.split('?')[0]) || 
-      (v.title && title && v.title.toLowerCase() === title.toLowerCase())
-    );
-    if (matchingVideo && (matchingVideo.hasEad === false || !matchingVideo.eadFormUrl || matchingVideo.eadFormUrl.trim() === '')) {
+    if (!matchingVideo || matchingVideo.hasEad === false || !matchingVideo.eadFormUrl || matchingVideo.eadFormUrl.trim() === '') {
       playerJumpEadBtn.style.display = 'none';
     } else {
       playerJumpEadBtn.style.display = 'inline-flex';
+      const isWatched = isEadVideoCompleted(matchingVideo.id);
+      if (isWatched) {
+        playerJumpEadBtn.innerHTML = '📝 Fazer EAD (Liberado ✓)';
+        playerJumpEadBtn.style.background = '#059669';
+        playerJumpEadBtn.style.borderColor = '#10b981';
+      } else {
+        playerJumpEadBtn.innerHTML = '🔒 Fazer EAD (Assista até o fim)';
+        playerJumpEadBtn.style.background = '#334155';
+        playerJumpEadBtn.style.borderColor = '#475569';
+      }
     }
   }
 
@@ -899,6 +989,14 @@ window.closeVideoModal = function() {
   const videoModal = document.getElementById('videoFullscreenModal');
   const iframe = document.getElementById('fullscreenVideoIframe');
   if (!videoModal) return;
+
+  if (fullscreenYtPoll) {
+    clearInterval(fullscreenYtPoll);
+    fullscreenYtPoll = null;
+  }
+  if (fullscreenYtPlayer && typeof fullscreenYtPlayer.stopVideo === 'function') {
+    try { fullscreenYtPlayer.stopVideo(); } catch (e) {}
+  }
 
   if (document.fullscreenElement && typeof document.exitFullscreen === 'function') {
     document.exitFullscreen().catch(() => {});
@@ -981,7 +1079,6 @@ function initEvents() {
   if (backToHubFromDocsBtn) {
     backToHubFromDocsBtn.addEventListener('click', () => {
       closeDocsModal();
-      openTrainingHubModal();
     });
   }
   if (docsSearchInput) {
@@ -999,6 +1096,75 @@ function initEvents() {
       docsSearchInput.focus();
     });
   }
+
+  if (docsViewAllBtn) {
+    docsViewAllBtn.addEventListener('click', () => {
+      openDocsModal('all');
+    });
+  }
+
+  // Ações do Modal de Busca Geral Coringa
+  if (globalSearchCloseBtn) {
+    globalSearchCloseBtn.addEventListener('click', closeGlobalSearchModal);
+  }
+  if (globalSearchModal) {
+    globalSearchModal.addEventListener('click', (e) => {
+      if (e.target === globalSearchModal) closeGlobalSearchModal();
+    });
+  }
+  if (globalSearchInput) {
+    globalSearchInput.addEventListener('input', (e) => {
+      const val = e.target.value;
+      if (globalClearSearchBtn) globalClearSearchBtn.style.display = val.length > 0 ? 'block' : 'none';
+      renderGlobalSearchResults();
+    });
+  }
+  if (globalClearSearchBtn) {
+    globalClearSearchBtn.addEventListener('click', () => {
+      if (globalSearchInput) globalSearchInput.value = '';
+      globalClearSearchBtn.style.display = 'none';
+      renderGlobalSearchResults();
+      if (globalSearchInput) globalSearchInput.focus();
+    });
+  }
+
+  // Filtros por Categoria na Busca Coringa
+  document.querySelectorAll('.global-filter-pill').forEach(pill => {
+    pill.addEventListener('click', () => {
+      document.querySelectorAll('.global-filter-pill').forEach(p => p.classList.remove('active'));
+      pill.classList.add('active');
+      currentGlobalSearchType = pill.getAttribute('data-type') || 'all';
+      renderGlobalSearchResults();
+    });
+  });
+
+  // Atalho de Teclado ESC para fechar Busca Coringa
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && globalSearchModal && globalSearchModal.style.display !== 'none') {
+      closeGlobalSearchModal();
+    }
+  });
+
+  // Eventos dos Links do Dropdown no Cabeçalho
+  document.querySelectorAll('.nav-dropdown-link').forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const cat = link.getAttribute('data-catalog-cat') || 'all';
+      const dropdownItem = document.getElementById('navDocsDropdownItem');
+      if (dropdownItem) dropdownItem.classList.remove('dropdown-open');
+      openDocsModal(cat);
+    });
+  });
+
+  // Eventos dos Sublinks no Menu Mobile Drawer
+  document.querySelectorAll('.mobile-subnav-link').forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      if (mobileNavDrawer) mobileNavDrawer.classList.remove('is-open');
+      const cat = link.getAttribute('data-catalog-cat') || 'all';
+      openDocsModal(cat);
+    });
+  });
 
   // Ações do Modal de Avaliações EAD
   if (trainingEadCloseBtn) {
@@ -1044,6 +1210,45 @@ function initEvents() {
     eadBackToVideosBtn.addEventListener('click', backToVideosList);
   }
 
+
+
+  // Ouvinte de mensagens do YouTube IFrame para detectar quando o vídeo atinge o fim (PlayerState.ENDED = 0)
+  window.addEventListener('message', (event) => {
+    try {
+      let data = event.data;
+      if (typeof data === 'string') {
+        try { data = JSON.parse(data); } catch (e) { return; }
+      }
+      if (!data) return;
+
+      let ended = false;
+      if (data.event === 'onStateChange' && (data.info === 0 || data.data === 0)) {
+        ended = true;
+      } else if (data.event === 'infoDelivery' && data.info && data.info.playerState === 0) {
+        ended = true;
+      } else if (data.info && data.info.playerState === 0) {
+        ended = true;
+      }
+
+      if (ended) {
+        const subjectId = activeEadSubjectId || currentPlayingVideoId || 'video-uso-do-hotsales';
+        handleVideoCompletion(subjectId);
+      }
+    } catch (err) {}
+  });
+
+  // Envia heartbeat 'listening' para que os iframes do YouTube emitam eventos
+  setInterval(() => {
+    try {
+      const iframes = document.querySelectorAll('iframe');
+      iframes.forEach(ifr => {
+        if (ifr && ifr.contentWindow && (ifr.src.includes('youtube') || ifr.src.includes('youtu.be'))) {
+          ifr.contentWindow.postMessage(JSON.stringify({ event: 'listening' }), '*');
+        }
+      });
+    } catch (e) {}
+  }, 500);
+
   // Botão para assistir à aula em vídeo a partir do topo do formulário EAD
   if (eadWatchRelatedVideoBtn) {
     eadWatchRelatedVideoBtn.addEventListener('click', () => {
@@ -1056,15 +1261,18 @@ function initEvents() {
     });
   }
 
-  // Atalho dentro do player de vídeo para fazer avaliação EAD sem precisar assistir até o final
+  // Atalho dentro do player de vídeo para fazer avaliação EAD
   const playerJumpEadBtn = document.getElementById('playerJumpEadBtn');
   if (playerJumpEadBtn) {
     playerJumpEadBtn.addEventListener('click', () => {
-      const currentIframe = document.getElementById('fullscreenVideoIframe');
-      const currentSrc = currentIframe ? currentIframe.src : '';
-      const matchingVideo = VIDEOS_DATA.find(v => v.youtubeVideoEmbed && currentSrc.includes(v.youtubeVideoEmbed.split('?')[0]));
+      let targetId = currentPlayingVideoId || activeEadSubjectId || 'video-uso-do-hotsales';
+      const isWatched = isEadVideoCompleted(targetId);
+      if (!isWatched) {
+        showToast('⚠️ Assista ao vídeo explicativo até o final para liberar a avaliação EAD.');
+        return;
+      }
       window.closeVideoModal();
-      openVideoCategoriesModal(matchingVideo ? matchingVideo.id : null);
+      openVideoCategoriesModal(targetId);
     });
   }
 
@@ -1168,8 +1376,9 @@ function initEvents() {
     });
   });
 
-  // Ordenação da lista no modal
+  // Ordenação da lista no modal (padrão: por categoria)
   if (sortOrderSelect) {
+    sortOrderSelect.value = currentSortOrder;
     sortOrderSelect.addEventListener('change', (e) => {
       currentSortOrder = e.target.value;
       applyMenuFilterAndSort();
@@ -1297,11 +1506,13 @@ function renderMenuOptions(data) {
         `;
 
         html += groupItems.map(item => `
-          <div class="menu-option-item" data-id="${item.id}">
+          <div class="menu-option-item category-${item.category} ${item.badgeClass}" data-id="${item.id}">
             <div class="menu-option-num">${overallIndex++}</div>
-            <div class="menu-option-title">${item.title}</div>
-            <span class="menu-option-badge ${item.badgeClass}">${item.categoryLabel}</span>
-            <span class="menu-option-arrow">↗</span>
+            <div class="menu-option-content">
+              <div class="menu-option-title">${item.title}</div>
+              <span class="menu-option-badge ${item.badgeClass}">${item.categoryLabel}</span>
+            </div>
+            <span class="menu-option-arrow" aria-hidden="true">→</span>
           </div>
         `).join('');
       }
@@ -1313,11 +1524,13 @@ function renderMenuOptions(data) {
     const sorted = [...data].sort((a, b) => a.title.localeCompare(b.title, 'pt-BR'));
 
     menuOptionsList.innerHTML = sorted.map((item, index) => `
-      <div class="menu-option-item" data-id="${item.id}">
+      <div class="menu-option-item category-${item.category} ${item.badgeClass}" data-id="${item.id}">
         <div class="menu-option-num">${index + 1}</div>
-        <div class="menu-option-title">${item.title}</div>
-        <span class="menu-option-badge ${item.badgeClass}">${item.categoryLabel}</span>
-        <span class="menu-option-arrow">↗</span>
+        <div class="menu-option-content">
+          <div class="menu-option-title">${item.title}</div>
+          <span class="menu-option-badge ${item.badgeClass}">${item.categoryLabel}</span>
+        </div>
+        <span class="menu-option-arrow" aria-hidden="true">→</span>
       </div>
     `).join('');
   }
@@ -1393,14 +1606,49 @@ function closeTrainingHubModal() {
 }
 
 // ==========================================================================
-// FUNÇÕES DE DOCUMENTAÇÕES EM PDF
+// FUNÇÕES DE CATÁLOGOS E CADERNOS EM PDF (AUTO ELÉTRICA, PESADA, QUÍMICO, FIXAÇÃO)
 // ==========================================================================
-function openDocsModal() {
+let currentDocsCategory = 'all';
+
+function updateDocsCategoryUI(category) {
+  const badgeEl = document.getElementById('trainingDocsBadge');
+  const titleEl = document.getElementById('trainingDocsTitle');
+  const subtitleEl = document.getElementById('trainingDocsSubtitle');
+  const viewAllBtn = document.getElementById('docsViewAllBtn');
+  const filterBar = document.getElementById('catalogFilterBar');
+
+  if (category && category !== 'all') {
+    const doc = DOCS_DATA.find(d => d.category === category);
+    if (doc) {
+      if (badgeEl) {
+        badgeEl.textContent = `Linha ${doc.categoryLabel}`;
+        badgeEl.className = `modal-badge tag-${doc.category}`;
+      }
+      if (titleEl) titleEl.textContent = doc.title;
+      if (subtitleEl) subtitleEl.textContent = doc.description;
+    }
+    if (viewAllBtn) viewAllBtn.style.display = 'inline-flex';
+    if (filterBar) filterBar.style.display = 'none';
+  } else {
+    if (badgeEl) {
+      badgeEl.textContent = 'Documentos de treinamentos';
+      badgeEl.className = 'modal-badge badge-docs';
+    }
+    if (titleEl) titleEl.textContent = 'Manuais';
+    if (subtitleEl) subtitleEl.textContent = 'Consulte e faça o download dos manuais em PDF oficiais da UniFort:';
+    if (viewAllBtn) viewAllBtn.style.display = 'none';
+    if (filterBar) filterBar.style.display = 'flex';
+  }
+}
+
+function openDocsModal(category = 'all') {
+  currentDocsCategory = category || 'all';
   if (trainingDocsModal) {
     trainingDocsModal.style.display = 'flex';
     document.body.style.overflow = 'hidden';
     if (docsSearchInput) docsSearchInput.value = '';
     if (docsClearSearchBtn) docsClearSearchBtn.style.display = 'none';
+    updateDocsCategoryUI(currentDocsCategory);
     renderDocsCardsList();
   }
 }
@@ -1414,7 +1662,8 @@ function closeDocsModal() {
       (!systemHelpMenuModal || systemHelpMenuModal.style.display === 'none') &&
       (!videoCategoriesModal || videoCategoriesModal.style.display === 'none') &&
       (!trainingEadModal || trainingEadModal.style.display === 'none') &&
-      (!trainingHubModal || trainingHubModal.style.display === 'none')) {
+      (!trainingHubModal || trainingHubModal.style.display === 'none') &&
+      (!globalSearchModal || globalSearchModal.style.display === 'none')) {
     document.body.style.overflow = 'auto';
   }
 }
@@ -1424,6 +1673,8 @@ function renderDocsCardsList() {
 
   const query = docsSearchInput ? normalizeString(docsSearchInput.value) : '';
   const filtered = DOCS_DATA.filter(doc => {
+    const matchesCat = currentDocsCategory === 'all' || doc.category === currentDocsCategory;
+    if (!matchesCat) return false;
     if (!query) return true;
     const titleMatch = normalizeString(doc.title).includes(query);
     const descMatch = normalizeString(doc.description).includes(query);
@@ -1434,9 +1685,10 @@ function renderDocsCardsList() {
   if (filtered.length === 0) {
     docsCardsList.innerHTML = `
       <div class="video-empty-state" style="grid-column: 1 / -1;">
-        <div class="video-empty-icon">📄</div>
-        <h4>Nenhuma documentação encontrada</h4>
-        <p>Nenhum documento PDF corresponde aos termos pesquisados.</p>
+        <div class="video-empty-icon">📁</div>
+        <h4>Nenhum catálogo encontrado</h4>
+        <p>Nenhum catálogo ou caderno corresponde ao filtro ou busca selecionada.</p>
+        <button type="button" class="btn-clean-filter" onclick="openDocsModal('all')" style="margin-top: 10px; padding: 7px 16px; border-radius: 6px; background: #16375c; color: #fff; border: none; cursor: pointer; font-weight: 700;">Ver Todos os Catálogos</button>
       </div>
     `;
     return;
@@ -1455,19 +1707,379 @@ function renderDocsCardsList() {
           </svg>
         </div>
         <div class="doc-card-title-wrap">
-          <span class="video-category-tag tag-${doc.category}" style="margin-bottom: 4px; display: inline-block;">${doc.categoryLabel}</span>
+          <span class="doc-category-badge tag-${doc.category}">${doc.categoryLabel}</span>
           <h4>${doc.title}</h4>
-          <span class="doc-card-meta">${doc.fileSize} • ${doc.pages}</span>
+          <span class="doc-card-meta">${doc.fileSize ? `${doc.fileSize} • ` : ''}${doc.pages || 'Catálogo Oficial'}</span>
         </div>
       </div>
       <p class="doc-card-desc">${doc.description}</p>
       <div class="doc-card-actions">
-        <a href="${doc.pdfUrl}" target="_blank" rel="noopener" class="btn-open-pdf" title="Visualizar documento em PDF">
-          <span>Abrir PDF ↗</span>
+        <a href="${doc.pdfUrl}" target="_blank" rel="noopener" class="btn-open-pdf" title="Abrir e consultar catálogo em PDF">
+          <span>Abrir Catálogo (PDF) ↗</span>
         </a>
       </div>
     </div>
   `).join('');
+}
+
+// ==========================================================================
+// FUNÇÕES DA BUSCA GERAL CORINGA (PESQUISAR EM TODO O CONTEÚDO DO PORTAL)
+// ==========================================================================
+function escapeHtml(str) {
+  if (!str) return '';
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#039;');
+}
+
+function getGlobalSearchIndex() {
+  const items = [];
+
+  // 1. Dicas e Diagnósticos do HotSales (HELP_DATA)
+  HELP_DATA.forEach(item => {
+    items.push({
+      id: item.id,
+      type: 'ajuda',
+      badgeLabel: 'Diagnóstico HotSales',
+      badgeClass: 'badge-type-ajuda',
+      title: item.title,
+      subtitle: `${item.categoryLabel} • Diagnóstico de Sistema`,
+      description: item.problemNotice || item.subtitle || (item.causes && item.causes[0]) || '',
+      actionLabel: 'Ver Solução →',
+      onSelect: () => {
+        closeGlobalSearchModal();
+        openModal(item.id);
+      },
+      corpus: normalizeString(`${item.id} ${item.title} ${item.subtitle || ''} ${item.problemNotice || ''} ${(item.causes || []).join(' ')} ${(item.tags || []).join(' ')} ${item.categoryLabel}`)
+    });
+  });
+
+  // 2. Biblioteca de Vídeos (VIDEOS_DATA)
+  VIDEOS_DATA.forEach(video => {
+    items.push({
+      id: video.id,
+      type: 'video',
+      badgeLabel: 'Vídeo Tutorial',
+      badgeClass: 'badge-type-video',
+      title: video.title,
+      subtitle: `Treinamento ${video.categoryLabel} • Vídeo Aula`,
+      description: video.description || 'Assista à videoaula explicativa com passo a passo das rotinas.',
+      actionLabel: 'Assistir Vídeo ↗',
+      onSelect: () => {
+        closeGlobalSearchModal();
+        window.openVideoModal(video.youtubeVideoEmbed, video.youtubeVideoUrl, video.title);
+      },
+      corpus: normalizeString(`${video.id} ${video.title} ${video.description} ${(video.tags || []).join(' ')} ${video.categoryLabel}`)
+    });
+
+    // Se tiver EAD, indexa como item de avaliação
+    if (video.hasEad) {
+      items.push({
+        id: `ead-${video.id}`,
+        type: 'ead',
+        badgeLabel: 'Avaliação EAD',
+        badgeClass: 'badge-type-ead',
+        title: `Avaliação EAD: ${video.title}`,
+        subtitle: `Questionário Oficial • Treinamento ${video.categoryLabel}`,
+        description: `Formulário oficial de avaliação do treinamento ${video.title}. Teste seus conhecimentos e registre seu progresso.`,
+        actionLabel: 'Fazer EAD 📝',
+        onSelect: () => {
+          closeGlobalSearchModal();
+          openVideoCategoriesModal(video.id);
+        },
+        corpus: normalizeString(`ead avaliacao prova teste questionario certidao formulario responder ${video.title} ${video.categoryLabel}`)
+      });
+    }
+  });
+
+  // 3. Catálogos e Cadernos em PDF (DOCS_DATA)
+  DOCS_DATA.forEach(doc => {
+    items.push({
+      id: doc.id,
+      type: 'doc',
+      badgeLabel: 'Catálogo Oficial (PDF)',
+      badgeClass: 'badge-type-doc',
+      title: doc.title,
+      subtitle: `${doc.categoryLabel} • ${doc.pages || 'Catálogo Técnico'} • ${doc.fileSize || 'PDF'}`,
+      description: doc.description || 'Catálogo técnico oficial com códigos, fotos e especificações de produtos.',
+      actionLabel: 'Abrir Catálogo (PDF) ↗',
+      onSelect: () => {
+        closeGlobalSearchModal();
+        openDocsModal(doc.category);
+      },
+      corpus: normalizeString(`${doc.id} ${doc.title} ${doc.description} ${doc.categoryLabel} parafuso paquimetro porca arruela lampada rele chicote silicone quimico aditivo graxa catalogo pdf`)
+    });
+  });
+
+  // 4. Filiais UniFort
+  items.push({
+    id: 'info-filiais-unifort',
+    type: 'extra',
+    badgeLabel: 'Presença UniFort',
+    badgeClass: 'badge-type-extra',
+    title: 'Nossas Filiais & Centros de Distribuição',
+    subtitle: 'Matriz e Logística Integrada',
+    description: 'Consulte informações de atendimento da Matriz UniFort, CD Logístico Principal, telefones e canais de contato corporativos.',
+    actionLabel: 'Ver Filiais →',
+    onSelect: () => {
+      closeGlobalSearchModal();
+      const modal = document.getElementById('filiaisModal');
+      if (modal) {
+        modal.style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+      }
+    },
+    corpus: normalizeString('filiais matriz unidades centro distribuicao logistica enderecos telefones contatos unifort')
+  });
+
+  // 5. Calculadora de Meta de Vendas
+  items.push({
+    id: 'tool-calculadora-meta',
+    type: 'extra',
+    badgeLabel: 'Ferramenta Comercial',
+    badgeClass: 'badge-type-extra',
+    title: 'Calculadora de Meta Diária do Vendedor / RCA',
+    subtitle: 'Simulação e Ritmo Diário de Vendas',
+    description: 'Calcule o ritmo necessário para atingir suas metas no mês com base em vendas atuais e dias úteis restantes.',
+    actionLabel: 'Abrir Calculadora →',
+    onSelect: () => {
+      closeGlobalSearchModal();
+      const modal = document.getElementById('calculatorModal');
+      if (modal) {
+        modal.style.display = 'flex';
+        document.body.style.overflow = 'hidden';
+      }
+    },
+    corpus: normalizeString('calculadora meta de vendas faturamento simulacao dias uteis rca vendedor atingimento saldo ritmo')
+  });
+
+  // 6. Portal RCA UniFort
+  items.push({
+    id: 'link-portal-rca',
+    type: 'extra',
+    badgeLabel: 'Portal Externo',
+    badgeClass: 'badge-type-extra',
+    title: 'Portal RCA UniFort (Indicadores & Comissões)',
+    subtitle: 'Plataforma Comercial do Representante',
+    description: 'Acesse indicadores de vendas, comissões, relatórios de faturamento e extrato de pedidos do representante.',
+    actionLabel: 'Acessar Portal RCA ↗',
+    onSelect: () => {
+      window.open('https://unifort-ltda.github.io/portal-rca-unifort/#', '_blank');
+    },
+    corpus: normalizeString('portal rca vendas comissoes indicadores relatorios faturamento pedidos rca extrato clientes')
+  });
+
+  // 7. HotSales Versão Web
+  items.push({
+    id: 'link-hotsales-web',
+    type: 'extra',
+    badgeLabel: 'Sistema Online',
+    badgeClass: 'badge-type-extra',
+    title: 'HotSales Web (Acesso pelo Navegador)',
+    subtitle: 'Emissão e Consulta de Pedidos Online',
+    description: 'Acesse o sistema HotSales diretamente pelo navegador de internet no computador, tablet ou celular para emissão de pedidos.',
+    actionLabel: 'Acessar HotSales Web ↗',
+    onSelect: () => {
+      window.open('https://webunifort.hotsales.com.br/#/login', '_blank');
+    },
+    corpus: normalizeString('hotsales web navegador login online pedidos estoque clientes sistema computador tablet')
+  });
+
+  // 8. Atualização do Aplicativo HotSales
+  items.push({
+    id: 'link-atualizar-app',
+    type: 'extra',
+    badgeLabel: 'Aplicativo Mobile',
+    badgeClass: 'badge-type-extra',
+    title: 'Como verificar e atualizar o aplicativo HotSales',
+    subtitle: 'Google Play Store / Apple App Store',
+    description: 'Mantenha o aplicativo HotSales sempre na versão mais recente para garantir estabilidade, novos recursos e sincronização sem falhas.',
+    actionLabel: 'Atualizar na Loja ↗',
+    onSelect: () => {
+      window.open('https://play.google.com/store/apps/details?id=br.com.dynamicssales.dynamicssales&pcampaignid=web_share', '_blank');
+    },
+    corpus: normalizeString('atualizar aplicativo app hotsales loja play store google play app store download versao nova update')
+  });
+
+  return items;
+}
+
+function openGlobalSearchModal(initialQuery = '') {
+  if (!globalSearchModal) return;
+  globalSearchModal.style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+  currentGlobalSearchType = 'all';
+
+  if (globalSearchInput) {
+    globalSearchInput.value = initialQuery;
+    setTimeout(() => {
+      if (globalSearchInput) globalSearchInput.focus();
+    }, 60);
+  }
+  if (globalClearSearchBtn) {
+    globalClearSearchBtn.style.display = initialQuery ? 'block' : 'none';
+  }
+
+  // Atualizar pílulas de filtro
+  document.querySelectorAll('.global-filter-pill').forEach(pill => {
+    pill.classList.toggle('active', pill.getAttribute('data-type') === 'all');
+  });
+
+  renderGlobalSearchResults();
+}
+
+function closeGlobalSearchModal() {
+  if (globalSearchModal) {
+    globalSearchModal.style.display = 'none';
+  }
+  if ((!solutionModal || solutionModal.style.display === 'none') &&
+      (!systemHelpMenuModal || systemHelpMenuModal.style.display === 'none') &&
+      (!videoCategoriesModal || videoCategoriesModal.style.display === 'none') &&
+      (!trainingDocsModal || trainingDocsModal.style.display === 'none') &&
+      (!trainingEadModal || trainingEadModal.style.display === 'none') &&
+      (!trainingHubModal || trainingHubModal.style.display === 'none')) {
+    document.body.style.overflow = 'auto';
+  }
+}
+
+function renderGlobalSearchResults() {
+  if (!globalSearchResultsList) return;
+
+  const rawQuery = globalSearchInput ? globalSearchInput.value.trim() : '';
+  const query = normalizeString(rawQuery);
+  const searchDialog = document.querySelector('.global-search-dialog');
+  const searchBody = document.getElementById('globalSearchBody') || document.querySelector('.global-search-body');
+
+  // Se o campo estiver vazio (sem assunto digitado), mantém o modal limpo e compacto
+  if (!query) {
+    globalSearchResultsList.innerHTML = '';
+    if (globalSearchStatusBar) globalSearchStatusBar.style.display = 'none';
+    if (searchBody) searchBody.style.display = 'none';
+    if (searchDialog) searchDialog.classList.remove('has-results');
+    return;
+  }
+
+  // Há assunto digitado: exibe o corpo de resultados e adiciona a classe has-results
+  if (searchBody) searchBody.style.display = 'block';
+  if (searchDialog) searchDialog.classList.add('has-results');
+
+  const allItems = getGlobalSearchIndex();
+
+  // Atualizar contadores das pílulas se existirem
+  const countAll = allItems.length;
+  const countAjuda = allItems.filter(i => i.type === 'ajuda').length;
+  const countVideo = allItems.filter(i => i.type === 'video').length;
+  const countDoc = allItems.filter(i => i.type === 'doc').length;
+  const countEad = allItems.filter(i => i.type === 'ead').length;
+  const countExtra = allItems.filter(i => i.type === 'extra').length;
+
+  const cAllEl = document.getElementById('countGlobalAll');
+  const cAjudaEl = document.getElementById('countGlobalAjuda');
+  const cVideoEl = document.getElementById('countGlobalVideo');
+  const cDocEl = document.getElementById('countGlobalDoc');
+  const cEadEl = document.getElementById('countGlobalEad');
+  const cExtraEl = document.getElementById('countGlobalExtra');
+
+  if (cAllEl) cAllEl.textContent = countAll;
+  if (cAjudaEl) cAjudaEl.textContent = countAjuda;
+  if (cVideoEl) cVideoEl.textContent = countVideo;
+  if (cDocEl) cDocEl.textContent = countDoc;
+  if (cEadEl) cEadEl.textContent = countEad;
+  if (cExtraEl) cExtraEl.textContent = countExtra;
+
+  // Filtrar itens
+  let filtered = allItems;
+  if (currentGlobalSearchType !== 'all') {
+    filtered = filtered.filter(i => i.type === currentGlobalSearchType);
+  }
+
+  const tokens = query.split(/\s+/).filter(Boolean);
+  filtered = filtered.filter(item => {
+    return tokens.every(token => item.corpus.includes(token));
+  });
+
+  // Atualizar status bar
+  if (globalSearchStatusBar && globalSearchSummaryText) {
+    globalSearchStatusBar.style.display = 'flex';
+    globalSearchSummaryText.innerHTML = `<strong>${filtered.length}</strong> resultado(s) encontrado(s) para "<strong>${escapeHtml(rawQuery)}</strong>"`;
+  }
+
+  if (filtered.length === 0) {
+    globalSearchResultsList.innerHTML = `
+      <div class="video-empty-state" style="padding: 24px 16px;">
+        <div class="video-empty-icon" style="font-size: 2rem;">🔍</div>
+        <h4 style="font-size: 1.05rem; margin-bottom: 6px;">Nenhum resultado encontrado</h4>
+        <p style="font-size: 0.88rem; color: #64748b;">Não encontramos nada correspondente a "${escapeHtml(rawQuery)}". Tente buscar por termos como "login", "pedido", "sincronismo", "catálogo", "paquímetro" ou "meta".</p>
+        <button type="button" class="btn-clean-filter" id="globalClearFilterActionBtn" style="margin-top: 12px; padding: 7px 18px; border-radius: 6px; background: #16375c; color: #fff; border: none; cursor: pointer; font-weight: 700;">Limpar Busca</button>
+      </div>
+    `;
+
+    const clearBtn = document.getElementById('globalClearFilterActionBtn');
+    if (clearBtn) {
+      clearBtn.addEventListener('click', () => {
+        if (globalSearchInput) globalSearchInput.value = '';
+        if (globalClearSearchBtn) globalClearSearchBtn.style.display = 'none';
+        currentGlobalSearchType = 'all';
+        renderGlobalSearchResults();
+        if (globalSearchInput) globalSearchInput.focus();
+      });
+    }
+    return;
+  }
+
+  globalSearchResultsList.innerHTML = filtered.map(item => renderGlobalResultCardHtml(item, query)).join('');
+  attachGlobalCardClickEvents(filtered);
+}
+
+function renderGlobalResultCardHtml(item, query) {
+  const displayTitle = highlightMatches(item.title, query);
+  const displayDesc = highlightMatches(item.description, query);
+
+  return `
+    <div class="global-result-card" data-global-id="${item.id}">
+      <div class="global-card-top-row">
+        <span class="global-res-badge ${item.badgeClass}">${item.badgeLabel}</span>
+        <span class="global-res-action-tag">${item.actionLabel}</span>
+      </div>
+      <h4 class="global-res-title">${displayTitle}</h4>
+      <p class="global-res-desc">${displayDesc}</p>
+    </div>
+  `;
+}
+
+function attachGlobalCardClickEvents(items) {
+  const itemMap = new Map(items.map(i => [i.id, i]));
+  globalSearchResultsList.querySelectorAll('.global-result-card').forEach(card => {
+    card.addEventListener('click', () => {
+      const id = card.getAttribute('data-global-id');
+      const item = itemMap.get(id);
+      if (item && typeof item.onSelect === 'function') {
+        item.onSelect();
+      }
+    });
+  });
+}
+
+function highlightMatches(text, query) {
+  if (!text) return '';
+  if (!query) return escapeHtml(text);
+  const tokens = query.split(/\s+/).filter(Boolean);
+  if (tokens.length === 0) return escapeHtml(text);
+
+  let escaped = escapeHtml(text);
+  tokens.forEach(tok => {
+    if (tok.length < 2) return;
+    try {
+      const re = new RegExp(`(${tok.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'gi');
+      escaped = escaped.replace(re, '<mark class="search-match">$1</mark>');
+    } catch (e) {
+      // Ignorar erros de regex
+    }
+  });
+  return escaped;
 }
 
 // ==========================================================================
@@ -1522,26 +2134,39 @@ function renderEadAssessmentsList() {
     return;
   }
 
-  eadAssessmentsList.innerHTML = filtered.map(item => `
-    <div class="ead-assessment-item">
-      <div class="ead-item-info">
-        <div class="ead-item-tags">
-          <span class="video-category-tag tag-${item.videoCategory}">${item.categoryLabel}</span>
-          <span class="ead-item-status-pill">Avaliação EAD Disponível</span>
+  eadAssessmentsList.innerHTML = filtered.map(item => {
+    const isWatched = isEadVideoCompleted(item.id);
+    let statusPill = '🔒 Vídeo Pendente (Assista para Liberar)';
+    let statusStyle = 'background-color: #fee2e2; color: #b91c1c; font-weight: 800;';
+    let btnText = 'Assistir Aula para Liberar ▶';
+
+    if (isWatched) {
+      statusPill = '🔓 Avaliação Disponível';
+      statusStyle = 'background-color: #dcfce7; color: #16a34a; font-weight: 800;';
+      btnText = 'Acessar Avaliação (Google Forms) 📝';
+    }
+
+    return `
+      <div class="ead-assessment-item">
+        <div class="ead-item-info">
+          <div class="ead-item-tags">
+            <span class="video-category-tag tag-${item.videoCategory}">${item.categoryLabel}</span>
+            <span class="ead-item-status-pill" style="${statusStyle}">${statusPill}</span>
+          </div>
+          <h3 class="ead-item-title">${item.title}</h3>
+          <p class="ead-item-desc">${item.description || 'Avaliação oficial no Google Forms sobre os conteúdos deste treinamento.'}</p>
         </div>
-        <h3 class="ead-item-title">${item.title}</h3>
-        <p class="ead-item-desc">${item.description || 'Avaliação oficial sobre os conteúdos deste treinamento.'}</p>
+        <div class="ead-item-action">
+          <button type="button" class="btn-start-ead" data-id="${item.id}" title="${btnText}">
+            <span>${btnText}</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </button>
+        </div>
       </div>
-      <div class="ead-item-action">
-        <button type="button" class="btn-start-ead" data-id="${item.id}" title="Acessar formulário da avaliação EAD">
-          <span>Acessar EAD</span>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M5 12h14M12 5l7 7-7 7"/>
-          </svg>
-        </button>
-      </div>
-    </div>
-  `).join('');
+    `;
+  }).join('');
 
   eadAssessmentsList.querySelectorAll('.btn-start-ead').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -1553,8 +2178,67 @@ function renderEadAssessmentsList() {
 }
 
 // ==========================================================================
-// FUNÇÕES DA CENTRAL DE VÍDEOS & FORMULÁRIO EAD
+// FUNÇÕES DA CENTRAL DE VÍDEOS & FORMULÁRIO EAD INTERATIVO
 // ==========================================================================
+function getEadVideoVersionKey(subjectId) {
+  const item = VIDEOS_DATA.find(v => v.id === subjectId);
+  const src = (item && (item.youtubeVideoEmbed || item.youtubeVideoUrl)) || '';
+  const driveMatch = src.match(/\/d\/([\w-]+)/);
+  const ytMatch = src.match(/(?:youtu\.be\/|embed\/|v\/|watch\?v=)([\w-]{11})/);
+  const mediaId = driveMatch ? driveMatch[1] : (ytMatch ? ytMatch[1] : 'v1');
+  return 'ead_video_watched_' + subjectId + '_' + mediaId;
+}
+
+function isEadVideoCompleted(subjectId) {
+  if (!subjectId) return false;
+  const key = getEadVideoVersionKey(subjectId);
+  return localStorage.getItem(key) === 'true';
+}
+
+function markEadVideoAsCompleted(subjectId) {
+  if (!subjectId) return;
+  const key = getEadVideoVersionKey(subjectId);
+  localStorage.setItem(key, 'true');
+
+  // Limpa registros legados não-versionados para manter integridade
+  try {
+    localStorage.removeItem('ead_video_watched_' + subjectId);
+  } catch (e) {}
+
+  // Se o modal EAD estiver aberto no estado bloqueado, desbloqueia imediatamente
+  if (activeEadSubjectId === subjectId) {
+    showEadUnlockedState(subjectId);
+  }
+
+  // Atualiza botão do player em tela cheia se estiver aberto
+  const playerJumpEadBtn = document.getElementById('playerJumpEadBtn');
+  if (playerJumpEadBtn) {
+    playerJumpEadBtn.innerHTML = '📝 Fazer EAD (Liberado ✓)';
+    playerJumpEadBtn.style.background = '#059669';
+    playerJumpEadBtn.style.borderColor = '#10b981';
+  }
+
+  // Re-renderiza a lista de avaliações se estiver aberta
+  if (trainingEadModal && trainingEadModal.style.display === 'flex') {
+    renderEadAssessmentsList();
+  }
+}
+
+function getEadResult(subjectId) {
+  try {
+    const raw = localStorage.getItem('ead_result_' + subjectId);
+    return raw ? JSON.parse(raw) : null;
+  } catch (e) {
+    return null;
+  }
+}
+
+function saveEadResult(subjectId, result) {
+  try {
+    localStorage.setItem('ead_result_' + subjectId, JSON.stringify(result));
+  } catch (e) {}
+}
+
 function openVideoCategoriesModal(subjectId = null) {
   if (!videoCategoriesModal) return;
 
@@ -1580,6 +2264,22 @@ function closeVideoCategoriesModal() {
     if (dialog) dialog.classList.remove('ead-fullscreen');
   }
 
+  if (eadYtPoll) {
+    clearInterval(eadYtPoll);
+    eadYtPoll = null;
+  }
+
+  // Para vídeo bloqueado se estiver tocando
+  const lockedIframe = document.getElementById('eadLockedVideoIframe');
+  if (lockedIframe) lockedIframe.src = '';
+  if (eadYtPlayer && typeof eadYtPlayer.stopVideo === 'function') {
+    try { eadYtPlayer.stopVideo(); } catch (e) {}
+  }
+
+  // Limpa formulário Google Forms
+  const eadIframe = document.getElementById('eadMainGoogleForms');
+  if (eadIframe) eadIframe.src = '';
+
   if ((!solutionModal || solutionModal.style.display === 'none') &&
       (!systemHelpMenuModal || systemHelpMenuModal.style.display === 'none') &&
       (!trainingDocsModal || trainingDocsModal.style.display === 'none') &&
@@ -1590,17 +2290,16 @@ function closeVideoCategoriesModal() {
 }
 
 function openEadSubjectForm(subjectId, fromEadList = false) {
-  const item = VIDEOS_DATA.find(v => v.id === subjectId);
+  const item = VIDEOS_DATA.find(v => v.id === subjectId) || VIDEOS_DATA[0];
   if (!item) return;
 
-  // Se o EAD deste vídeo estiver desativado, retorna para a lista e avisa
-  if (item.hasEad === false || !item.eadFormUrl || !item.eadFormUrl.trim()) {
+  if (item.hasEad === false) {
     backToVideosList();
     showToast('Este vídeo não possui avaliação EAD.');
     return;
   }
 
-  activeEadSubjectId = subjectId;
+  activeEadSubjectId = item.id;
   openedFromEadList = fromEadList;
 
   // Atualiza o texto do botão voltar dentro do EAD
@@ -1626,11 +2325,7 @@ function openEadSubjectForm(subjectId, fromEadList = false) {
     eadActiveSubjectBadge.className = `video-category-tag tag-${item.videoCategory}`;
   }
 
-  if (eadMainGoogleForms) {
-    eadMainGoogleForms.src = item.eadFormUrl || 'https://docs.google.com/forms/d/e/1FAIpQLSc_EXAMPLE_FORMS_URL/viewform?embedded=true';
-  }
-
-  // Oculta a lista de vídeos e os controles de filtro/pesquisa para foco total na avaliação
+  // Oculta a lista de vídeos e os controles de filtro/pesquisa
   if (trainingViewVideos) {
     trainingViewVideos.classList.remove('active');
     trainingViewVideos.style.display = 'none';
@@ -1639,15 +2334,252 @@ function openEadSubjectForm(subjectId, fromEadList = false) {
     trainingVideosControls.style.display = 'none';
   }
 
-  // Exibe o painel do formulário EAD
+  // Exibe o painel do EAD
   if (trainingViewEad) {
     trainingViewEad.style.display = 'block';
     setTimeout(() => trainingViewEad.classList.add('active'), 10);
+  }
+
+  // Verifica status do vídeo: assistido ou bloqueado
+  const isWatched = isEadVideoCompleted(item.id);
+
+  if (!isWatched) {
+    showEadLockedState(item.id);
+  } else {
+    showEadUnlockedState(item.id);
+  }
+}
+
+let eadYtPlayer = null;
+let eadYtPoll = null;
+
+function setupEadLockedPlayer(subjectId) {
+  const item = VIDEOS_DATA.find(v => v.id === subjectId) || VIDEOS_DATA[0];
+  const lockedIframe = document.getElementById('eadLockedVideoIframe');
+  const ytContainer = document.getElementById('eadEmbeddedYtPlayer');
+  const statusBar = document.getElementById('eadLockStatusBar');
+  if (!item) return;
+
+  if (eadYtPoll) {
+    clearInterval(eadYtPoll);
+    eadYtPoll = null;
+  }
+
+  const isGoogleDrive = (item.youtubeVideoUrl && item.youtubeVideoUrl.includes('drive.google.com')) ||
+                        (item.youtubeVideoEmbed && item.youtubeVideoEmbed.includes('drive.google.com'));
+
+  if (isGoogleDrive) {
+    if (ytContainer) {
+      ytContainer.style.display = 'none';
+      if (eadYtPlayer && typeof eadYtPlayer.stopVideo === 'function') {
+        try { eadYtPlayer.stopVideo(); } catch (e) {}
+      }
+    }
+
+    const driveIdMatch = (item.youtubeVideoUrl && item.youtubeVideoUrl.match(/\/d\/([\w-]+)/)) ||
+                         (item.youtubeVideoEmbed && item.youtubeVideoEmbed.match(/\/d\/([\w-]+)/));
+    const driveId = driveIdMatch ? driveIdMatch[1] : '1tWyEwL5hJVdpNgRtrYBrvCrOJWKq3GhS';
+
+    if (lockedIframe) {
+      lockedIframe.style.display = 'block';
+      let driveSrc = item.youtubeVideoEmbed || item.youtubeVideoUrl || `https://drive.google.com/file/d/${driveId}/preview`;
+      driveSrc = driveSrc.replace(/\/view(\?.*)?$/, '/preview');
+      if (!driveSrc.includes('/preview')) {
+        driveSrc = driveSrc.split('?')[0] + '/preview';
+      }
+      lockedIframe.src = driveSrc;
+    }
+
+    if (statusBar) {
+      statusBar.innerHTML = `
+        <div class="status-left">
+          <span class="ead-status-pulse" style="background-color: #10b981;"></span>
+          <span id="eadLockStatusText"><strong>Vídeo da Aula (Google Drive):</strong> Assista ao vídeo explicativo acima. Ao concluir seus estudos, clique no botão para desbloquear e iniciar a avaliação oficial.</span>
+        </div>
+        <button type="button" class="btn-ead-finish-watch" id="btnEadDriveFinish" title="Clique para liberar a avaliação após assistir ao vídeo">
+          <span>✓ Já Assisti • Fazer Avaliação EAD</span>
+        </button>
+      `;
+      const btnDriveFinish = document.getElementById('btnEadDriveFinish');
+      if (btnDriveFinish) {
+        btnDriveFinish.addEventListener('click', () => {
+          handleVideoCompletion(subjectId);
+        });
+      }
+    }
+    return;
+  }
+
+  // Se for YouTube
+  if (statusBar) {
+    statusBar.innerHTML = `
+      <div class="status-left">
+        <span class="ead-status-pulse"></span>
+        <span id="eadLockStatusText"><strong>Atenção:</strong> Assista ao vídeo explicativo até o final. A avaliação oficial será liberada e aberta automaticamente assim que o vídeo terminar.</span>
+      </div>
+      <button type="button" class="btn-ead-finish-watch" id="btnEadManualUnlock" title="Clique caso o vídeo já tenha chegado ao fim" style="display: none;">
+        <span>✓ Já Finalizei o Vídeo • Liberar EAD</span>
+      </button>
+    `;
+    const btnUnlock = document.getElementById('btnEadManualUnlock');
+    if (btnUnlock) {
+      btnUnlock.addEventListener('click', () => {
+        handleVideoCompletion(subjectId);
+      });
+    }
+  }
+
+  // Salvaguarda: exibe o botão após 12 segundos para garantir que ninguém fique preso caso o navegador bloqueie eventos do YouTube
+  setTimeout(() => {
+    const btnUnlock = document.getElementById('btnEadManualUnlock');
+    if (btnUnlock && !isEadVideoCompleted(subjectId)) {
+      btnUnlock.style.display = 'inline-flex';
+    }
+  }, 12000);
+
+  let ytId = 'Ki_7Dl3bs1k';
+  if (item.youtubeVideoUrl) {
+    const m = item.youtubeVideoUrl.match(/(?:youtu\.be\/|youtube\.com\/(?:embed\/|v\/|watch\?v=|watch\?.+&v=))([\w-]{11})/);
+    if (m) ytId = m[1];
+  } else if (item.youtubeVideoEmbed) {
+    const m = item.youtubeVideoEmbed.match(/(?:embed\/|v\/)([\w-]{11})/);
+    if (m) ytId = m[1];
+  }
+
+  if (window.YT && window.YT.Player) {
+    if (lockedIframe) {
+      lockedIframe.style.display = 'none';
+      lockedIframe.src = '';
+    }
+    if (ytContainer) {
+      ytContainer.style.display = 'block';
+      if (eadYtPlayer && typeof eadYtPlayer.loadVideoById === 'function') {
+        try {
+          eadYtPlayer.loadVideoById(ytId);
+          return;
+        } catch (e) {}
+      }
+      ytContainer.innerHTML = '';
+      const holder = document.createElement('div');
+      ytContainer.appendChild(holder);
+      try {
+        eadYtPlayer = new YT.Player(holder, {
+          videoId: ytId,
+          width: '100%',
+          height: '100%',
+          playerVars: {
+            autoplay: 1,
+            rel: 0,
+            enablejsapi: 1,
+            modestbranding: 1
+          },
+          events: {
+            'onStateChange': function(event) {
+              if (event.data === (window.YT?.PlayerState?.ENDED ?? 0)) {
+                handleVideoCompletion(subjectId);
+              }
+            }
+          }
+        });
+
+        // Polling contínuo para garantir detecção do fim do vídeo
+        eadYtPoll = setInterval(() => {
+          try {
+            if (eadYtPlayer && typeof eadYtPlayer.getCurrentTime === 'function' && typeof eadYtPlayer.getDuration === 'function') {
+              const cur = eadYtPlayer.getCurrentTime();
+              const dur = eadYtPlayer.getDuration();
+              if (dur > 0 && cur >= (dur - 2)) {
+                handleVideoCompletion(subjectId);
+                clearInterval(eadYtPoll);
+              }
+            }
+          } catch (e) {}
+        }, 1000);
+
+      } catch (err) {
+        if (lockedIframe) {
+          lockedIframe.style.display = 'block';
+          lockedIframe.src = `https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&rel=0&enablejsapi=1`;
+        }
+      }
+    }
+  } else {
+    if (ytContainer) ytContainer.style.display = 'none';
+    if (lockedIframe) {
+      lockedIframe.style.display = 'block';
+      let embed = item.youtubeVideoEmbed || `https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&rel=0`;
+      if (!embed.includes('enablejsapi=1')) {
+        embed += (embed.includes('?') ? '&' : '?') + 'enablejsapi=1';
+      }
+      lockedIframe.src = embed;
+    }
+  }
+}
+
+window.onYouTubeIframeAPIReady = function() {
+  const lockedState = document.getElementById('eadLockedState');
+  if (lockedState && lockedState.style.display !== 'none' && activeEadSubjectId) {
+    setupEadLockedPlayer(activeEadSubjectId);
+  }
+};
+
+function showEadLockedState(subjectId) {
+  const lockedState = document.getElementById('eadLockedState');
+  const unlockedState = document.getElementById('eadUnlockedState');
+  const resultState = document.getElementById('eadResultState');
+
+  if (unlockedState) unlockedState.style.display = 'none';
+  if (resultState) resultState.style.display = 'none';
+  if (lockedState) lockedState.style.display = 'block';
+
+  setupEadLockedPlayer(subjectId);
+}
+
+function showEadUnlockedState(subjectId) {
+  const lockedState = document.getElementById('eadLockedState');
+  const unlockedState = document.getElementById('eadUnlockedState');
+  const lockedIframe = document.getElementById('eadLockedVideoIframe');
+
+  if (lockedIframe) lockedIframe.src = '';
+  if (eadYtPlayer && typeof eadYtPlayer.stopVideo === 'function') {
+    try { eadYtPlayer.stopVideo(); } catch (e) {}
+  }
+
+  if (lockedState) lockedState.style.display = 'none';
+  if (unlockedState) {
+    unlockedState.style.display = 'block';
+    setTimeout(() => {
+      unlockedState.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 150);
+  }
+
+  const item = VIDEOS_DATA.find(v => v.id === subjectId) || VIDEOS_DATA[0];
+  if (!item) return;
+
+  const eadIframe = document.getElementById('eadMainGoogleForms');
+  const eadExternalBtn = document.getElementById('eadOpenExternalFormsBtn');
+
+  let formUrl = item.eadFormUrl || '';
+  if (formUrl) {
+    if (eadIframe) {
+      eadIframe.src = formUrl;
+    }
+    if (eadExternalBtn) {
+      eadExternalBtn.href = formUrl;
+    }
   }
 }
 
 function backToVideosList() {
   activeEadSubjectId = null;
+
+  // Para vídeo bloqueado se estiver tocando
+  const lockedIframe = document.getElementById('eadLockedVideoIframe');
+  if (lockedIframe) lockedIframe.src = '';
+
+  // Limpa formulário Google Forms ao retornar
+  const eadIframe = document.getElementById('eadMainGoogleForms');
+  if (eadIframe) eadIframe.src = '';
 
   // Se a avaliação foi aberta a partir da lista direta de EADs, retorna para a lista de EADs
   if (openedFromEadList) {
@@ -2030,11 +2962,17 @@ function openModal(id) {
 
   const modalYoutubeBtn = document.getElementById('modalYoutubeBtn');
   if (modalYoutubeBtn) {
-    if (item.youtubeVideoUrl) {
+    if (item.youtubeVideoUrl || item.youtubeVideoEmbed) {
       modalYoutubeBtn.style.display = 'inline-flex';
+      const isDrive = (item.youtubeVideoUrl && item.youtubeVideoUrl.includes('drive.google.com')) || 
+                      (item.youtubeVideoEmbed && item.youtubeVideoEmbed.includes('drive.google.com'));
+      const textSpan = modalYoutubeBtn.querySelector('span');
+      if (textSpan) {
+        textSpan.textContent = isDrive ? 'Assistir Vídeo ↗' : 'Assistir Vídeo ↗';
+      }
       modalYoutubeBtn.onclick = (e) => {
         if (e) e.stopPropagation();
-        window.openVideoModal(item.youtubeVideoEmbed, item.youtubeVideoUrl);
+        window.openVideoModal(item.youtubeVideoEmbed, item.youtubeVideoUrl, item.title);
       };
     } else {
       modalYoutubeBtn.style.display = 'none';
@@ -2834,3 +3772,234 @@ function showToast(message, duration = 4000) {
     }, 300);
   }, duration);
 }
+
+
+// ==========================================================================
+// INICIALIZAÇÃO DE EVENTOS DO NOVO LAYOUT CORPORATIVO (FIEL AO ANEXO)
+// ==========================================================================
+document.addEventListener('DOMContentLoaded', () => {
+  // 1. Navegação Header e Hero
+  const navHomeBtn = document.getElementById('navHomeBtn');
+  const navDicasBtn = document.getElementById('navDicasBtn');
+  const navTreinamentosBtn = document.getElementById('navTreinamentosBtn');
+  const navVideosBtn = document.getElementById('navVideosBtn');
+  const navDocsBtn = document.getElementById('navDocsBtn');
+  const navCalcBtn = document.getElementById('navCalcBtn');
+  const navFiliaisBtn = document.getElementById('navFiliaisBtn');
+  const navDivulgacoesBtn = document.getElementById('navDivulgacoesBtn');
+
+  const headerSearchBtn = document.getElementById('headerSearchBtn');
+  const headerProfileBtn = document.getElementById('headerProfileBtn');
+  const heroStartBtn = document.getElementById('heroStartBtn');
+  const heroExploreBtn = document.getElementById('heroExploreBtn');
+  const quickDocsBtn = document.getElementById('quickDocsBtn');
+  const quickCalcBtn = document.getElementById('quickCalcBtn');
+
+  // Menu Mobile
+  const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+  const mobileNavDrawer = document.getElementById('mobileNavDrawer');
+
+  // Novos Modais
+  const calculatorModal = document.getElementById('calculatorModal');
+  const calculatorCloseBtn = document.getElementById('calculatorCloseBtn');
+  const filiaisModal = document.getElementById('filiaisModal');
+  const filiaisCloseBtn = document.getElementById('filiaisCloseBtn');
+  const divulgacoesModal = document.getElementById('divulgacoesModal');
+  const divulgacoesCloseBtn = document.getElementById('divulgacoesCloseBtn');
+  const profileModal = document.getElementById('profileModal');
+  const profileCloseBtn = document.getElementById('profileCloseBtn');
+
+  // Funções Auxiliares de Abertura / Fechamento dos Novos Modais
+  function openCustomModal(modal) {
+    if (!modal) return;
+    modal.style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeCustomModal(modal) {
+    if (!modal) return;
+    modal.style.display = 'none';
+    document.body.style.overflow = 'auto';
+  }
+
+  // Eventos de Fechamento
+  if (calculatorCloseBtn) calculatorCloseBtn.addEventListener('click', () => closeCustomModal(calculatorModal));
+  if (filiaisCloseBtn) filiaisCloseBtn.addEventListener('click', () => closeCustomModal(filiaisModal));
+  if (divulgacoesCloseBtn) divulgacoesCloseBtn.addEventListener('click', () => closeCustomModal(divulgacoesModal));
+  if (profileCloseBtn) profileCloseBtn.addEventListener('click', () => closeCustomModal(profileModal));
+
+  // Fechar ao clicar no backdrop
+  [calculatorModal, filiaisModal, divulgacoesModal, profileModal].forEach(modal => {
+    if (modal) {
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeCustomModal(modal);
+      });
+    }
+  });
+
+  // Abertura dos Modais e Links da Navbar
+  if (navHomeBtn) {
+    navHomeBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  if (navDicasBtn) {
+    navDicasBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      openMenuModal();
+    });
+  }
+
+  if (navTreinamentosBtn) {
+    navTreinamentosBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      openTrainingHubModal();
+    });
+  }
+
+  if (navVideosBtn) {
+    navVideosBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      openVideoCategoriesModal();
+    });
+  }
+
+  if (navDocsBtn) {
+    const navDocsDropdownItem = document.getElementById('navDocsDropdownItem');
+    navDocsBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      if (navDocsDropdownItem) {
+        navDocsDropdownItem.classList.toggle('dropdown-open');
+      }
+    });
+
+    document.addEventListener('click', (e) => {
+      if (navDocsDropdownItem && !navDocsDropdownItem.contains(e.target)) {
+        navDocsDropdownItem.classList.remove('dropdown-open');
+      }
+    });
+  }
+
+  if (navCalcBtn) {
+    navCalcBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      openCustomModal(calculatorModal);
+    });
+  }
+
+  if (navFiliaisBtn) {
+    navFiliaisBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      openCustomModal(filiaisModal);
+    });
+  }
+
+  if (navDivulgacoesBtn) {
+    navDivulgacoesBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      openCustomModal(divulgacoesModal);
+    });
+  }
+
+  // Botões de Ação do Topo (Busca Geral Coringa & Perfil)
+  if (headerSearchBtn) {
+    headerSearchBtn.addEventListener('click', () => {
+      openGlobalSearchModal();
+    });
+  }
+
+  if (headerProfileBtn) {
+    headerProfileBtn.addEventListener('click', () => {
+      openCustomModal(profileModal);
+    });
+  }
+
+  // Botões do Hero
+  if (heroStartBtn) {
+    heroStartBtn.addEventListener('click', () => {
+      openTrainingHubModal();
+    });
+  }
+
+  if (heroExploreBtn) {
+    heroExploreBtn.addEventListener('click', () => {
+      openMenuModal();
+    });
+  }
+
+  // Cards de Acesso Rápido
+  if (quickDocsBtn) {
+    quickDocsBtn.addEventListener('click', () => {
+      openDocsModal();
+    });
+  }
+
+  if (quickCalcBtn) {
+    quickCalcBtn.addEventListener('click', () => {
+      openCustomModal(calculatorModal);
+    });
+  }
+
+  // Menu Mobile Drawer Toggle
+  if (mobileMenuToggle && mobileNavDrawer) {
+    mobileMenuToggle.addEventListener('click', () => {
+      mobileNavDrawer.classList.toggle('is-open');
+    });
+
+    // Ações dos links no menu mobile
+    mobileNavDrawer.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        mobileNavDrawer.classList.remove('is-open');
+        const action = link.dataset.action;
+        if (action === 'home') window.scrollTo({ top: 0, behavior: 'smooth' });
+        else if (action === 'dicas') openMenuModal();
+        else if (action === 'treinamentos') openTrainingHubModal();
+        else if (action === 'videos') openVideoCategoriesModal();
+        else if (action === 'docs') openDocsModal();
+        else if (action === 'calc') openCustomModal(calculatorModal);
+        else if (action === 'rca') window.open('https://unifort-ltda.github.io/portal-rca-unifort/#', '_blank');
+        else if (action === 'hotsales') window.open('https://webunifort.hotsales.com.br/#/login', '_blank');
+        else if (action === 'filiais') openCustomModal(filiaisModal);
+        else if (action === 'divulgacoes') openCustomModal(divulgacoesModal);
+      });
+    });
+  }
+
+  // 2. Lógica da Calculadora de Meta
+  const btnCalcularMeta = document.getElementById('btnCalcularMeta');
+  if (btnCalcularMeta) {
+    btnCalcularMeta.addEventListener('click', calcularMetaVendas);
+  }
+
+  function calcularMetaVendas() {
+    const meta = parseFloat(document.getElementById('calcMetaTotal')?.value) || 0;
+    const vendas = parseFloat(document.getElementById('calcVendasAtuais')?.value) || 0;
+    const diasTotais = parseInt(document.getElementById('calcDiasTotais')?.value) || 0;
+    const diasTrab = parseInt(document.getElementById('calcDiasTrabalhados')?.value) || 0;
+
+    const atingimento = meta > 0 ? (vendas / meta) * 100 : 0;
+    const saldo = Math.max(0, meta - vendas);
+    const diasRestantes = Math.max(0, diasTotais - diasTrab);
+    const metaDiaria = diasRestantes > 0 ? saldo / diasRestantes : 0;
+    const mediaAtual = diasTrab > 0 ? vendas / diasTrab : 0;
+    const projecao = vendas + (mediaAtual * diasRestantes);
+    const percProjecao = meta > 0 ? (projecao / meta) * 100 : 0;
+
+    const resAtingimento = document.getElementById('resAtingimento');
+    const resSaldoRestante = document.getElementById('resSaldoRestante');
+    const resDiasRestantes = document.getElementById('resDiasRestantes');
+    const resMetaDiaria = document.getElementById('resMetaDiaria');
+    const resProjecao = document.getElementById('resProjecao');
+
+    const fmtBRL = (val) => val.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+
+    if (resAtingimento) resAtingimento.textContent = atingimento.toFixed(1).replace('.', ',') + '%';
+    if (resSaldoRestante) resSaldoRestante.textContent = fmtBRL(saldo);
+    if (resDiasRestantes) resDiasRestantes.textContent = diasRestantes + ' dias úteis';
+    if (resMetaDiaria) resMetaDiaria.textContent = fmtBRL(metaDiaria) + ' / dia';
+    if (resProjecao) resProjecao.textContent = fmtBRL(projecao) + ' (' + percProjecao.toFixed(1).replace('.', ',') + '%)';
+  }
+});
