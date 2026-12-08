@@ -176,6 +176,26 @@ const HELP_DATA = [
     tags: ['erro - cliente já está cadastrado', 'cliente já está cadastrado', 'novo cliente', 'cnpj', 'cpf', 'código', 'busca avançada', 'rca', 'outra base', 'vincular', 'administrador', 'cadastrado', 'pesquisar','pesquisa','buscar','consultar']
   },
   {
+    id: 'receita-federal-cnpj-indisponivel',
+    category: 'checklist',
+    categoryLabel: 'Checklist Inicial',
+    badgeClass: 'badge-checklist',
+    title: 'Erro - Consulta de CNPJ na Receita Federal indisponível',
+    subtitle: 'Mensagem ao clicar no botão "Rec. Federal" durante o cadastro de cliente',
+    previewType: 'dark-alert-preview',
+    alertTitle: 'Erro',
+    alertMessage: 'A consulta de CNPJ na Receita Federal está indisponível no momento. Tente novamente em alguns instantes ou preencha os dados manualmente.',
+    problemNotice: 'Ao clicar no botão "Rec. Federal" para buscar os dados automaticamente pelo CNPJ, o serviço da Receita Federal pode estar temporariamente indisponível e exibir este erro.',
+    suggestions: [
+      'Clique em **Fechar** na mensagem de erro.',
+      '**Preencha os dados manualmente:** O sistema permite que o cadastro do cliente seja digitado manualmente, sem depender do botão **Rec. Federal**.',
+      '**Preencha todos os campos obrigatórios:** Digite manualmente todos os campos sinalizados com **asterisco (&#42;)**.',
+      'Após preencher todos os campos obrigatórios, clique em **Salvar** para concluir o cadastro.'
+    ],
+    showStoreBanner: false,
+    tags: ['erro - consulta de cnpj na receita federal indisponível', 'consulta de cnpj na receita federal', 'receita federal', 'rec.federal', 'rec federal', 'botão rec.federal', 'cnpj', 'indisponível', 'preencha os dados manualmente', 'digitar manualmente', 'manualmente', 'campos obrigatórios', 'asterisco', 'cadastro', 'novo cliente', 'salvar', 'erro']
+  },
+  {
     id: 'permission-error',
     category: 'login',
     categoryLabel: 'Login & Permissão',
@@ -197,6 +217,25 @@ const HELP_DATA = [
     ],
     showStoreBanner: false,
     tags: ['erro "você não tem permissão"', 'erro de permissão', 'permissão', 'atividade', 'não tem permissão', 'bloqueado', 'maiúsculas', 'webunifort', 'cadastro', 'sem permissão']
+  },
+  {
+    id: 'erro-versao-app-inferior',
+    category: 'conexao',
+    categoryLabel: 'Conexão & Dados',
+    badgeClass: 'badge-conexao',
+    title: 'Erro ao criar o pedido - Versão App inferior à requerida',
+    subtitle: 'Necessário atualizar o aplicativo HotSales para continuar emitindo pedidos',
+    previewType: 'dark-alert-preview',
+    alertTitle: 'Erro',
+    alertMessage: 'Erro ao criar o pedido. Versão App inferior a requerida, faça a atualização do app para que possa emitir pedidos!.',
+    problemNotice: 'O aplicativo está em uma versão desatualizada. É necessário atualizar o aplicativo para a versão mais recente para continuar com o pedido.',
+    suggestions: [
+      'Toque em **Fechar** na mensagem de erro.',
+      '**Atualize o aplicativo:** Acesse a loja de apps ([Play Store](https://play.google.com/store/apps/details?id=br.com.dynamicssales.dynamicssales&pcampaignid=web_share) ou [App Store](https://apps.apple.com/br/app/hotsales/id1413947343)) e clique em **Atualizar** para instalar a versão mais recente do HotSales.',
+      'Após finalizar a atualização, **abra o aplicativo novamente** e continue emitindo o pedido normalmente.'
+    ],
+    showStoreBanner: true,
+    tags: ['erro ao criar o pedido', 'versão app inferior a requerida', 'versao app inferior', 'versão inferior', 'requerida', 'faça a atualização do app', 'atualizar aplicativo', 'atualizar o aplicativo', 'emitir pedidos', 'criar pedido', 'continuar com o pedido', 'desatualizado', 'play store', 'app store', 'erro']
   },
   {
     id: 'db-download-error',
